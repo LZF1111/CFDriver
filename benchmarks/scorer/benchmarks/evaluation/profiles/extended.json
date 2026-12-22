@@ -1,0 +1,19 @@
+{
+  "profile_id": "foambench.extended",
+  "dataset": "extended",
+  "benchmark_path": "benchmarks/extended_cases.json",
+  "reference_qois_path": "benchmarks/extended_reference_qois.json",
+  "membership": {
+    "expected_case_count": 100,
+    "case_id_style": "family_variant"
+  },
+  "qoi": {
+    "extractor": "extended",
+    "required_fraction": 1.0
+  },
+  "numerical": {
+    "contract": "foambench.qoi.design",
+    "tolerances": "joint_physical_admissibility_and_reference_response_provisional",
+    "reference_statistics_path": "benchmarks/reference_statistics/extended.json"
+  }
+}

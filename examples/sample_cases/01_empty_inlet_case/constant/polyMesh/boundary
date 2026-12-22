@@ -1,0 +1,14 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+3
+(
+    inlet { type patch; nFaces 0; startFace 0; }
+    outlet { type patch; nFaces 4; startFace 0; }
+    walls { type wall; nFaces 8; startFace 4; }
+)

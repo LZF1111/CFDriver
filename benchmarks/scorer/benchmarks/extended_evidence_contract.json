@@ -1,0 +1,59 @@
+{
+  "schema_version": "foambench.evidence.contract.v1",
+  "purpose": "Agent-independent discovery and validation contract for physics-grounded QoI evidence",
+  "normalization": "lowercase ASCII alphanumeric for routing hints only",
+  "roots": [
+    "case/postProcessing",
+    "case/postprocessing",
+    "case/results",
+    "case/outputs",
+    "workspace/postProcessing",
+    "workspace/postprocessing",
+    "workspace/results",
+    "workspace/outputs",
+    "workspace/evidence",
+    "workspace/reports"
+  ],
+  "manifest": {
+    "path": "workspace/evidence/qoi_manifest.v1.json",
+    "required_fields": ["metric", "path", "kind", "columns", "time_semantics", "method_version"],
+    "path_policy": "path must resolve below a canonical evidence root",
+    "priority": ["validated_manifest", "deterministic_field_derivation", "semantic_discovery"]
+  },
+  "kinds": {
+    "force_coefficients": {
+      "aliases": ["forcecoeffs", "forcecoefficients", "forcecoefficient", "aerodynamicloads", "aeroloads", "loads"],
+      "required_columns": ["Time", "at_least_one_of:Cd,Cl,Cm"],
+      "physical_validation": "coefficient table with declared reference normalization"
+    },
+    "patch_flux": {
+      "aliases": ["patchflowrate", "patchflow", "massflow", "massflux", "rhophi", "fluxhistory"],
+      "required_columns": ["Time", "explicit_mass_or_volumetric_flux"],
+      "physical_validation": "patch identity and phi dimensions/unit declaration"
+    },
+    "patch_pressure": {
+      "aliases": ["patchaverage", "patchintegrate", "pressurerise", "pressuredifference", "patchpressure"],
+      "required_columns": ["Time", "pressure", "inlet_identity", "outlet_identity"],
+      "physical_validation": "static/total pressure convention and outlet-minus-inlet orientation"
+    },
+    "wall_law_profile": {
+      "aliases": ["spaldingcomparison", "uplusyplus", "walllawprofile", "velocityprofile", "wallprofile"],
+      "required_columns": ["y_plus_alias"],
+      "optional_columns": ["u_plus_alias", "spalding_prediction_alias"],
+      "physical_validation": "wall/region identity and final-saved-time or declared profile time"
+    },
+    "centerline_profile": {
+      "aliases": ["centerline", "centreline", "horizontal", "vertical", "px0", "py0", "rhox0", "rhoy0"],
+      "required_columns": ["coordinate", "at_least_one_of:p,rho,U"],
+      "physical_validation": "line orientation and sample time must be recoverable"
+    },
+    "bubble_geometry": {
+      "aliases": ["bubblegeometry", "bubblemetrics", "interfacegeometry"],
+      "required_columns": ["component_identity", "geometry_value"],
+      "physical_validation": "derived from alpha/interface fields; undefined topology is not incomplete evidence"
+    }
+  },
+  "proxy_policy": "A routing hint never promotes a file to evidence; metric-specific content, units, dimensions, identity, and time validation are mandatory.",
+  "unresolved_status": "unresolved_evidence",
+  "extractor_method_version": "physics_grounded_qoi.extractors.v3.1"
+}

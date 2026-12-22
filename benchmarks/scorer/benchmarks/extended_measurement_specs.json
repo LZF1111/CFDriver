@@ -1,0 +1,4290 @@
+{
+  "schema_version": "easyfoam.extbench.measurement_specs.v1",
+  "status": "executable_measurement_contract",
+  "scope": "ExtBench only",
+  "reference_values_included": false,
+  "tolerances_included": false,
+  "prompt_policy": "case entry may be shown after usr_requirement; reference answers and thresholds are never included",
+  "operations": [
+    "boundary_difference",
+    "boundary_flux",
+    "boundary_flux_ratio",
+    "branchwise_wall_law",
+    "connected_phase_geometry",
+    "declared_line_sample",
+    "feature_detector",
+    "force_coefficient_table",
+    "volume_field_statistic",
+    "wall_resolution",
+    "window_field_statistic"
+  ],
+  "cases": {
+    "yPlusVerification/1": {
+      "case_id": "yPlusVerification/1",
+      "family": "yPlusVerification",
+      "variant": "1",
+      "branch_id": "wall_law_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/2": {
+      "case_id": "yPlusVerification/2",
+      "family": "yPlusVerification",
+      "variant": "2",
+      "branch_id": "wall_law_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/3": {
+      "case_id": "yPlusVerification/3",
+      "family": "yPlusVerification",
+      "variant": "3",
+      "branch_id": "low_re_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/4": {
+      "case_id": "yPlusVerification/4",
+      "family": "yPlusVerification",
+      "variant": "4",
+      "branch_id": "low_re_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/5": {
+      "case_id": "yPlusVerification/5",
+      "family": "yPlusVerification",
+      "variant": "5",
+      "branch_id": "low_re_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/6": {
+      "case_id": "yPlusVerification/6",
+      "family": "yPlusVerification",
+      "variant": "6",
+      "branch_id": "low_re_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/7": {
+      "case_id": "yPlusVerification/7",
+      "family": "yPlusVerification",
+      "variant": "7",
+      "branch_id": "low_re_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/8": {
+      "case_id": "yPlusVerification/8",
+      "family": "yPlusVerification",
+      "variant": "8",
+      "branch_id": "wall_law_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/9": {
+      "case_id": "yPlusVerification/9",
+      "family": "yPlusVerification",
+      "variant": "9",
+      "branch_id": "wall_law_profile",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "first_cell_yplus",
+          "definition": "wall-normal y+ of first cell center on the declared wall patch",
+          "measurement": {
+            "operation": "wall_resolution",
+            "quantity": "first_cell_yplus",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "yPlusVerification/10": {
+      "case_id": "yPlusVerification/10",
+      "family": "yPlusVerification",
+      "variant": "10",
+      "branch_id": "multi_reynolds_branch",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "branchwise_wall_law_metrics",
+          "definition": "Spalding log-RMSE and first-cell yPlus preserved separately for Re_tau_180, Re_tau_395, and Re_tau_590 viscosity branches",
+          "measurement": {
+            "operation": "branchwise_wall_law",
+            "branches": [
+              "Re_tau_180",
+              "Re_tau_395",
+              "Re_tau_590"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/1": {
+      "case_id": "risingBubble/1",
+      "family": "risingBubble",
+      "variant": "1",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/2": {
+      "case_id": "risingBubble/2",
+      "family": "risingBubble",
+      "variant": "2",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/3": {
+      "case_id": "risingBubble/3",
+      "family": "risingBubble",
+      "variant": "3",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/4": {
+      "case_id": "risingBubble/4",
+      "family": "risingBubble",
+      "variant": "4",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/5": {
+      "case_id": "risingBubble/5",
+      "family": "risingBubble",
+      "variant": "5",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/6": {
+      "case_id": "risingBubble/6",
+      "family": "risingBubble",
+      "variant": "6",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/7": {
+      "case_id": "risingBubble/7",
+      "family": "risingBubble",
+      "variant": "7",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/8": {
+      "case_id": "risingBubble/8",
+      "family": "risingBubble",
+      "variant": "8",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/9": {
+      "case_id": "risingBubble/9",
+      "family": "risingBubble",
+      "variant": "9",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "risingBubble/10": {
+      "case_id": "risingBubble/10",
+      "family": "risingBubble",
+      "variant": "10",
+      "branch_id": "bubble_trajectory",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "bubble_centroid_y_final",
+          "definition": "final volume-weighted centroid of the connected gas region from alpha threshold",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_centroid_y",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "shape_aspect_ratio_final",
+          "definition": "final principal-axis aspect ratio of the connected gas region",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "largest_component_principal_aspect_ratio",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/1": {
+      "case_id": "supersonicCrossJet/1",
+      "family": "supersonicCrossJet",
+      "variant": "1",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/2": {
+      "case_id": "supersonicCrossJet/2",
+      "family": "supersonicCrossJet",
+      "variant": "2",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/3": {
+      "case_id": "supersonicCrossJet/3",
+      "family": "supersonicCrossJet",
+      "variant": "3",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/4": {
+      "case_id": "supersonicCrossJet/4",
+      "family": "supersonicCrossJet",
+      "variant": "4",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/5": {
+      "case_id": "supersonicCrossJet/5",
+      "family": "supersonicCrossJet",
+      "variant": "5",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/6": {
+      "case_id": "supersonicCrossJet/6",
+      "family": "supersonicCrossJet",
+      "variant": "6",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/7": {
+      "case_id": "supersonicCrossJet/7",
+      "family": "supersonicCrossJet",
+      "variant": "7",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/8": {
+      "case_id": "supersonicCrossJet/8",
+      "family": "supersonicCrossJet",
+      "variant": "8",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/9": {
+      "case_id": "supersonicCrossJet/9",
+      "family": "supersonicCrossJet",
+      "variant": "9",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "supersonicCrossJet/10": {
+      "case_id": "supersonicCrossJet/10",
+      "family": "supersonicCrossJet",
+      "variant": "10",
+      "branch_id": "jet_trajectory_and_shock",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "jet_to_mainstream_mass_flux_ratio",
+          "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time",
+          "measurement": {
+            "operation": "boundary_flux_ratio",
+            "field": "phi",
+            "quantity": "mass_flow",
+            "patch_roles": [
+              "declared_jet_inlet",
+              "declared_main_inlet"
+            ],
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "interior_pressure_span",
+          "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95",
+          "measurement": {
+            "operation": "window_field_statistic",
+            "field": "p",
+            "statistic": "max_minus_min",
+            "window": "task_declared_internal_shock_window",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "nozzleCDV/1": {
+      "case_id": "nozzleCDV/1",
+      "family": "nozzleCDV",
+      "variant": "1",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/2": {
+      "case_id": "nozzleCDV/2",
+      "family": "nozzleCDV",
+      "variant": "2",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/3": {
+      "case_id": "nozzleCDV/3",
+      "family": "nozzleCDV",
+      "variant": "3",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/4": {
+      "case_id": "nozzleCDV/4",
+      "family": "nozzleCDV",
+      "variant": "4",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/5": {
+      "case_id": "nozzleCDV/5",
+      "family": "nozzleCDV",
+      "variant": "5",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/6": {
+      "case_id": "nozzleCDV/6",
+      "family": "nozzleCDV",
+      "variant": "6",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/7": {
+      "case_id": "nozzleCDV/7",
+      "family": "nozzleCDV",
+      "variant": "7",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/8": {
+      "case_id": "nozzleCDV/8",
+      "family": "nozzleCDV",
+      "variant": "8",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/9": {
+      "case_id": "nozzleCDV/9",
+      "family": "nozzleCDV",
+      "variant": "9",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "nozzleCDV/10": {
+      "case_id": "nozzleCDV/10",
+      "family": "nozzleCDV",
+      "variant": "10",
+      "branch_id": "shock_present",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "global_pressure_span",
+        "pressure_min_max_without_section_or_centerline_definition"
+      ]
+    },
+    "MRF_stirredReactor/1": {
+      "case_id": "MRF_stirredReactor/1",
+      "family": "MRF_stirredReactor",
+      "variant": "1",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/2": {
+      "case_id": "MRF_stirredReactor/2",
+      "family": "MRF_stirredReactor",
+      "variant": "2",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/3": {
+      "case_id": "MRF_stirredReactor/3",
+      "family": "MRF_stirredReactor",
+      "variant": "3",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/4": {
+      "case_id": "MRF_stirredReactor/4",
+      "family": "MRF_stirredReactor",
+      "variant": "4",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/5": {
+      "case_id": "MRF_stirredReactor/5",
+      "family": "MRF_stirredReactor",
+      "variant": "5",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/6": {
+      "case_id": "MRF_stirredReactor/6",
+      "family": "MRF_stirredReactor",
+      "variant": "6",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/7": {
+      "case_id": "MRF_stirredReactor/7",
+      "family": "MRF_stirredReactor",
+      "variant": "7",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/8": {
+      "case_id": "MRF_stirredReactor/8",
+      "family": "MRF_stirredReactor",
+      "variant": "8",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/9": {
+      "case_id": "MRF_stirredReactor/9",
+      "family": "MRF_stirredReactor",
+      "variant": "9",
+      "branch_id": "single_phase_mixing",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_final",
+          "definition": "cell-volume-weighted final-time average velocity magnitude",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "MRF_stirredReactor/10": {
+      "case_id": "MRF_stirredReactor/10",
+      "family": "MRF_stirredReactor",
+      "variant": "10",
+      "branch_id": "two_phase_interface",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "volume_average_speed_history",
+          "definition": "cell-volume-weighted domain average of velocity magnitude over the saved reference time window",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_mean_magnitude",
+            "time_semantics": "saved_history"
+          }
+        },
+        {
+          "metric": "volume_speed_rms_history",
+          "definition": "cell-volume-weighted RMS spatial fluctuation of velocity magnitude about its instantaneous domain mean",
+          "measurement": {
+            "operation": "volume_field_statistic",
+            "field": "U",
+            "statistic": "cell_volume_weighted_rms_magnitude",
+            "time_semantics": "saved_history"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "alpha_minimum_history",
+        "global_alpha_minimum",
+        "unrelated_phase_extreme"
+      ]
+    },
+    "ERCOFTA_pump/1": {
+      "case_id": "ERCOFTA_pump/1",
+      "family": "ERCOFTA_pump",
+      "variant": "1",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/2": {
+      "case_id": "ERCOFTA_pump/2",
+      "family": "ERCOFTA_pump",
+      "variant": "2",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/3": {
+      "case_id": "ERCOFTA_pump/3",
+      "family": "ERCOFTA_pump",
+      "variant": "3",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/4": {
+      "case_id": "ERCOFTA_pump/4",
+      "family": "ERCOFTA_pump",
+      "variant": "4",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/5": {
+      "case_id": "ERCOFTA_pump/5",
+      "family": "ERCOFTA_pump",
+      "variant": "5",
+      "branch_id": "transient_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise_history",
+          "definition": "time-aligned pressure-rise history between declared inlet/outlet patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ],
+            "time_semantics": "trajectory"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/6": {
+      "case_id": "ERCOFTA_pump/6",
+      "family": "ERCOFTA_pump",
+      "variant": "6",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/7": {
+      "case_id": "ERCOFTA_pump/7",
+      "family": "ERCOFTA_pump",
+      "variant": "7",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/8": {
+      "case_id": "ERCOFTA_pump/8",
+      "family": "ERCOFTA_pump",
+      "variant": "8",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/9": {
+      "case_id": "ERCOFTA_pump/9",
+      "family": "ERCOFTA_pump",
+      "variant": "9",
+      "branch_id": "transient_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise_history",
+          "definition": "time-aligned pressure-rise history between declared inlet/outlet patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ],
+            "time_semantics": "trajectory"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "ERCOFTA_pump/10": {
+      "case_id": "ERCOFTA_pump/10",
+      "family": "ERCOFTA_pump",
+      "variant": "10",
+      "branch_id": "steady_pressure_flow",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "pressure_rise",
+          "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches",
+          "measurement": {
+            "operation": "boundary_difference",
+            "field": "p",
+            "quantity": "static_pressure",
+            "average": "area_weighted",
+            "orientation": "outlet_minus_inlet",
+            "patch_roles": [
+              "declared_outlet",
+              "declared_inlet"
+            ]
+          }
+        },
+        {
+          "metric": "mass_flow_rate",
+          "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions",
+          "measurement": {
+            "operation": "boundary_flux",
+            "field": "phi",
+            "quantity": "mass_or_volumetric_flow",
+            "signed": true,
+            "patch_role": "declared_inlet"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": [
+        "domain_pressure_span",
+        "global_p_min_max",
+        "unweighted_internal_pressure_range"
+      ]
+    },
+    "compressibleBubbleCollapse/1": {
+      "case_id": "compressibleBubbleCollapse/1",
+      "family": "compressibleBubbleCollapse",
+      "variant": "1",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/2": {
+      "case_id": "compressibleBubbleCollapse/2",
+      "family": "compressibleBubbleCollapse",
+      "variant": "2",
+      "branch_id": "materialized_single_bubble_response",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/3": {
+      "case_id": "compressibleBubbleCollapse/3",
+      "family": "compressibleBubbleCollapse",
+      "variant": "3",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/4": {
+      "case_id": "compressibleBubbleCollapse/4",
+      "family": "compressibleBubbleCollapse",
+      "variant": "4",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/5": {
+      "case_id": "compressibleBubbleCollapse/5",
+      "family": "compressibleBubbleCollapse",
+      "variant": "5",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/6": {
+      "case_id": "compressibleBubbleCollapse/6",
+      "family": "compressibleBubbleCollapse",
+      "variant": "6",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/7": {
+      "case_id": "compressibleBubbleCollapse/7",
+      "family": "compressibleBubbleCollapse",
+      "variant": "7",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/8": {
+      "case_id": "compressibleBubbleCollapse/8",
+      "family": "compressibleBubbleCollapse",
+      "variant": "8",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/9": {
+      "case_id": "compressibleBubbleCollapse/9",
+      "family": "compressibleBubbleCollapse",
+      "variant": "9",
+      "branch_id": "collapse_dynamics",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "compressibleBubbleCollapse/10": {
+      "case_id": "compressibleBubbleCollapse/10",
+      "family": "compressibleBubbleCollapse",
+      "variant": "10",
+      "branch_id": "axisymmetric_ring_interaction",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "equivalent_radius_final",
+          "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "equivalent_radius",
+            "time_semantics": "final_saved_time"
+          }
+        },
+        {
+          "metric": "final_component_count",
+          "definition": "number of retained connected gas components at the final saved field",
+          "measurement": {
+            "operation": "connected_phase_geometry",
+            "phase_field": "alpha.water",
+            "threshold": 0.5,
+            "quantity": "component_count",
+            "time_semantics": "final_saved_time"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/1": {
+      "case_id": "aerofoilNACA0012/1",
+      "family": "aerofoilNACA0012",
+      "variant": "1",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/2": {
+      "case_id": "aerofoilNACA0012/2",
+      "family": "aerofoilNACA0012",
+      "variant": "2",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/3": {
+      "case_id": "aerofoilNACA0012/3",
+      "family": "aerofoilNACA0012",
+      "variant": "3",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/4": {
+      "case_id": "aerofoilNACA0012/4",
+      "family": "aerofoilNACA0012",
+      "variant": "4",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/5": {
+      "case_id": "aerofoilNACA0012/5",
+      "family": "aerofoilNACA0012",
+      "variant": "5",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/6": {
+      "case_id": "aerofoilNACA0012/6",
+      "family": "aerofoilNACA0012",
+      "variant": "6",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/7": {
+      "case_id": "aerofoilNACA0012/7",
+      "family": "aerofoilNACA0012",
+      "variant": "7",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/8": {
+      "case_id": "aerofoilNACA0012/8",
+      "family": "aerofoilNACA0012",
+      "variant": "8",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/9": {
+      "case_id": "aerofoilNACA0012/9",
+      "family": "aerofoilNACA0012",
+      "variant": "9",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "aerofoilNACA0012/10": {
+      "case_id": "aerofoilNACA0012/10",
+      "family": "aerofoilNACA0012",
+      "variant": "10",
+      "branch_id": "aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/1": {
+      "case_id": "drivaerFastback/1",
+      "family": "drivaerFastback",
+      "variant": "1",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/2": {
+      "case_id": "drivaerFastback/2",
+      "family": "drivaerFastback",
+      "variant": "2",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/3": {
+      "case_id": "drivaerFastback/3",
+      "family": "drivaerFastback",
+      "variant": "3",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/4": {
+      "case_id": "drivaerFastback/4",
+      "family": "drivaerFastback",
+      "variant": "4",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/5": {
+      "case_id": "drivaerFastback/5",
+      "family": "drivaerFastback",
+      "variant": "5",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/6": {
+      "case_id": "drivaerFastback/6",
+      "family": "drivaerFastback",
+      "variant": "6",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/7": {
+      "case_id": "drivaerFastback/7",
+      "family": "drivaerFastback",
+      "variant": "7",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/8": {
+      "case_id": "drivaerFastback/8",
+      "family": "drivaerFastback",
+      "variant": "8",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/9": {
+      "case_id": "drivaerFastback/9",
+      "family": "drivaerFastback",
+      "variant": "9",
+      "branch_id": "steady_aerodynamic_loads",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd",
+          "definition": "drag coefficient from the forceCoeffs header-addressed Cd column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cl",
+          "definition": "lift coefficient from the header-addressed Cl column",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cl",
+            "time_semantics": "declared_steady_window"
+          }
+        },
+        {
+          "metric": "Cm",
+          "definition": "moment coefficient about declared reference center and pitch axis",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cm",
+            "time_semantics": "declared_steady_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "drivaerFastback/10": {
+      "case_id": "drivaerFastback/10",
+      "family": "drivaerFastback",
+      "variant": "10",
+      "branch_id": "transient_ddes",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "Cd_mean",
+          "definition": "time mean over statistically stationary DDES window",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "statistic": "mean",
+            "time_semantics": "declared_stationary_window"
+          }
+        },
+        {
+          "metric": "Cd_rms",
+          "definition": "RMS fluctuation over the same window",
+          "measurement": {
+            "operation": "force_coefficient_table",
+            "column": "Cd",
+            "statistic": "rms",
+            "time_semantics": "declared_stationary_window"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/1": {
+      "case_id": "riemann2D/1",
+      "family": "riemann2D",
+      "variant": "1",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/2": {
+      "case_id": "riemann2D/2",
+      "family": "riemann2D",
+      "variant": "2",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/3": {
+      "case_id": "riemann2D/3",
+      "family": "riemann2D",
+      "variant": "3",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/4": {
+      "case_id": "riemann2D/4",
+      "family": "riemann2D",
+      "variant": "4",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/5": {
+      "case_id": "riemann2D/5",
+      "family": "riemann2D",
+      "variant": "5",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/6": {
+      "case_id": "riemann2D/6",
+      "family": "riemann2D",
+      "variant": "6",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/7": {
+      "case_id": "riemann2D/7",
+      "family": "riemann2D",
+      "variant": "7",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/8": {
+      "case_id": "riemann2D/8",
+      "family": "riemann2D",
+      "variant": "8",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/9": {
+      "case_id": "riemann2D/9",
+      "family": "riemann2D",
+      "variant": "9",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    },
+    "riemann2D/10": {
+      "case_id": "riemann2D/10",
+      "family": "riemann2D",
+      "variant": "10",
+      "branch_id": "profile_and_event_error",
+      "measurement_schema": "easyfoam.extbench.measurement.v1",
+      "principal_measurements": [
+        {
+          "metric": "centerline_profiles",
+          "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines",
+          "measurement": {
+            "operation": "declared_line_sample",
+            "fields": [
+              "rho",
+              "U",
+              "p",
+              "T"
+            ],
+            "time_semantics": "declared_final_or_aligned_time",
+            "profile_roles": [
+              "horizontal_centerline",
+              "vertical_centerline"
+            ]
+          }
+        },
+        {
+          "metric": "event_locations",
+          "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector",
+          "measurement": {
+            "operation": "feature_detector",
+            "input": "centerline_profiles",
+            "detector_version": "extbench.riemann.features.v1"
+          }
+        }
+      ],
+      "evidence_requirements": {
+        "retain": "original mesh plus all fields and numeric output times needed by time_semantics",
+        "provenance": [
+          "source field",
+          "mesh or patch/probe definition",
+          "dimensions and units",
+          "time semantics",
+          "method version"
+        ]
+      },
+      "proxies_forbidden": []
+    }
+  }
+}

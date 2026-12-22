@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "foambench_qoi_candidate.schema.json",
+  "title": "FoamBench QoI candidate observation",
+  "type": "object",
+  "required": ["schema_version", "case_id", "qois", "health"],
+  "properties": {
+    "schema_version": {"type": "string", "pattern": "^foambench\\.qoi\\.candidate(?:\\.v[0-9]+)?$"},
+    "case_id": {"type": "string", "minLength": 1},
+    "status": {"type": "string"},
+    "qois": {"type": "object", "additionalProperties": {"oneOf": [{"type": "number"}, {"type": "object"}]}},
+    "principal_metrics": {"type": "array", "items": {"type": "string"}},
+    "required_metrics": {"type": "array", "items": {"type": "string"}},
+    "missing_metrics": {"type": "array", "items": {"type": "string"}},
+    "health": {"type": "object", "required": ["status"], "properties": {"status": {"type": "string"}}, "additionalProperties": true}
+  },
+  "additionalProperties": true
+}

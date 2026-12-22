@@ -1,0 +1,8 @@
+[project]
+name = "cfdriver"
+version = "1.0.0"
+description = "Zero-reference neuro-symbolic CFD verification and adaptive computational decision runtime"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24"]

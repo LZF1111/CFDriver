@@ -1,0 +1,41 @@
+{
+  "schema_version": "foambench.asset-manifest.v1",
+  "license": "GPL-3.0-or-later (OpenFOAM 13 tutorial-derived files)",
+  "assets": {
+    "simpleRushtonMRF/stirrer4": {
+      "path": "benchmarks/assets/openfoam13/simpleRushtonMRF/stirrer4.obj",
+      "sha256": "d64e176d6aa872857bb5b01791cc0441aa15ff8456440be7235f7481f658a117",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/simpleRushtonMRF/constant/geometry/stirrer4.obj"
+    },
+    "simpleRushtonMRF/stirrer6": {
+      "path": "benchmarks/assets/openfoam13/simpleRushtonMRF/stirrer6.obj",
+      "sha256": "d0572aec19c41b2454ba0d7eecd1e07a7aae6aa98695f35ce781715e663ae40b",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/simpleRushtonMRF/constant/geometry/stirrer6.obj"
+    },
+    "simpleRushtonMRF/baffles": {
+      "path": "benchmarks/assets/openfoam13/simpleRushtonMRF/baffles.obj",
+      "sha256": "612cb86bfa2c842444ba86f203af31c712da3e807ed537013fefff8ab40f42a2",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/simpleRushtonMRF/constant/geometry/baffles.obj"
+    },
+    "naca0012/NACA0012": {
+      "path": "benchmarks/assets/openfoam13/naca0012/NACA0012.obj.gz",
+      "sha256": "9fd098e03da6178852d4f9837bc06d2f24599065644f951b481907513d835d90",
+      "source": "OpenFOAM-13/tutorials/resources/geometry/NACA0012.obj.gz"
+    },
+    "drivaerFastback/body": {
+      "path": "benchmarks/assets/openfoam13/drivaerFastback/body.obj.gz",
+      "sha256": "0622638e6d9e2ef61d739ef2ae699ce4d5fb212abeaaa6f4583da54f3da24efe",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/drivaerFastback/constant/geometry/body.obj.gz"
+    },
+    "drivaerFastback/frontWheels": {
+      "path": "benchmarks/assets/openfoam13/drivaerFastback/frontWheels.obj.gz",
+      "sha256": "f3e4f7f432c3e76d4f509fbba2429825acfc25ab696265df73f828504e6483b7",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/drivaerFastback/constant/geometry/frontWheels.obj.gz"
+    },
+    "drivaerFastback/rearWheels": {
+      "path": "benchmarks/assets/openfoam13/drivaerFastback/rearWheels.obj.gz",
+      "sha256": "02f25f876414a9a4cbdb9cfb08da9916ac49f7851d4658067abc371447f882ce",
+      "source": "OpenFOAM-13/tutorials/incompressibleFluid/drivaerFastback/constant/geometry/rearWheels.obj.gz"
+    }
+  }
+}

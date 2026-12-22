@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "qoi_recovery_plan.schema.json",
+  "title": "Conservative QoI recovery plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "reason"],
+  "properties": {
+    "status": {"enum": ["recoverable", "unrecoverable", "uncertain"]},
+    "reason": {"type": "string"},
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["metric", "source", "operation"],
+        "properties": {
+          "metric": {"type": "string"},
+          "source": {"type": "string"},
+          "operation": {"enum": ["table_time_history", "branch_spalding_table"]},
+          "column": {"type": "string"},
+          "patch": {"type": "string"},
+          "branch_column": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "foambench_qoi_comparison.schema.json",
+  "title": "FoamBench QoI comparison",
+  "type": "object",
+  "required": ["schema_version", "status", "physics_grounded_qoi_pass", "qoi_pass_ratio", "qoi_quality", "qoi_coverage_fraction", "metrics"],
+  "properties": {
+    "schema_version": {"const": "foambench.qoi.case_comparison.v3"},
+    "status": {"enum": ["pass", "incomplete", "out_of_tolerance", "incomplete_and_out_of_tolerance", "invalid_contract", "error"]},
+    "physics_grounded_qoi_pass": {"type": "boolean"},
+    "threshold_pass": {"type": "boolean"},
+    "qoi_pass_ratio": {"type": "number", "minimum": 0, "maximum": 1},
+    "qoi_quality": {"type": "number", "minimum": 0, "maximum": 1},
+    "qoi_coverage_fraction": {"type": "number", "minimum": 0, "maximum": 1},
+    "coverage_fraction": {"type": "number", "minimum": 0, "maximum": 1},
+    "metrics": {"type": "object"},
+    "group_scores": {"type": "object"},
+    "missing_metrics": {"type": "array", "items": {"type": "string"}},
+    "out_of_tolerance_metrics": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

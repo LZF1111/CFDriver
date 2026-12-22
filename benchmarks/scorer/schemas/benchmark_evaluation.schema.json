@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "benchmark_evaluation.schema.json",
+  "title": "FoamBench Campaign and Case Evaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "profile_id",
+    "dataset",
+    "adapter",
+    "run_root",
+    "reference_qois",
+    "definitions",
+    "overall",
+    "families",
+    "cases"
+  ],
+  "properties": {
+    "schema_version": {"const": "foambench.campaign_evaluation.v1"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "profile_id": {"type": "string", "minLength": 1},
+    "dataset": {"type": "string", "minLength": 1},
+    "adapter": {"enum": ["easyfoam", "foamagent", "chatcfd", "coding-agent"]},
+    "run_root": {"type": "string", "minLength": 1},
+    "reference_qois": {"type": "string", "minLength": 1},
+    "definitions": {"type": "object"},
+    "overall": {"$ref": "#/$defs/summary"},
+    "families": {"type": "object", "additionalProperties": {"$ref": "#/$defs/summary"}},
+    "cases": {"type": "object", "additionalProperties": {"$ref": "#/$defs/case"}}
+  },
+  "$defs": {
+    "summary": {
+      "type": "object",
+      "required": [
+        "task_count",
+        "execution_pass_count",
+        "execution_pass_rate",
+        "numerical_pass_count",
+        "numerical_pass_rate_all_tasks",
+        "physics_grounded_qoi_pass_count",
+        "physics_grounded_qoi_pass_rate_all_tasks",
+        "end_to_end_pass_count",
+        "end_to_end_pass_rate",
+        "failure_taxonomy"
+      ],
+      "properties": {
+        "task_count": {"type": "integer", "minimum": 0},
+        "execution_pass_count": {"type": "integer", "minimum": 0},
+        "execution_pass_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "numerical_pass_count": {"type": "integer", "minimum": 0},
+        "numerical_pass_rate_all_tasks": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "physics_grounded_qoi_pass_count": {"type": "integer", "minimum": 0},
+        "physics_grounded_qoi_pass_rate_all_tasks": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "end_to_end_pass_count": {"type": "integer", "minimum": 0},
+        "end_to_end_pass_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "failure_taxonomy": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+      }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "schema_version",
+        "case_id",
+        "dataset",
+        "family",
+        "variant",
+        "replicate",
+        "execution",
+        "numerical",
+        "qoi",
+        "scores",
+        "resources",
+        "artifact",
+        "failure_categories"
+      ],
+      "properties": {
+        "schema_version": {"const": "foambench.case_evaluation.v1"},
+        "case_id": {"type": "string", "minLength": 1},
+        "dataset": {"type": "string", "minLength": 1},
+        "family": {"type": "string", "minLength": 1},
+        "variant": {"type": "string", "minLength": 1},
+        "replicate": {"type": "integer", "minimum": 1},
+        "execution": {"$ref": "#/$defs/assessment"},
+        "numerical": {"$ref": "#/$defs/assessment"},
+        "qoi": {
+          "type": "object",
+          "required": ["status", "physics_grounded_qoi_pass", "effective_pass_ratio", "candidate"],
+          "properties": {
+            "status": {"type": "string"},
+            "physics_grounded_qoi_pass": {"type": "boolean"},
+            "effective_pass_ratio": {"type": "number", "minimum": 0, "maximum": 1},
+            "candidate": {"type": "object"},
+            "comparison": {"type": ["object", "null"]}
+          }
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["execution_pass", "numerical_pass", "physics_grounded_qoi_pass", "end_to_end_pass"],
+          "properties": {
+            "execution_pass": {"type": "boolean"},
+            "numerical_pass": {"type": "boolean"},
+            "physics_grounded_qoi_pass": {"type": "boolean"},
+            "end_to_end_pass": {"type": "boolean"}
+          }
+        },
+        "resources": {"type": "object"},
+        "artifact": {"type": "object"},
+        "failure_categories": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "required": ["schema_version", "status", "checks", "failed_checks"],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "status": {"type": "string"},
+        "checks": {"type": "object"},
+        "failed_checks": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

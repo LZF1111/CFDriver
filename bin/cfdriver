@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if [ -d "${HOME:-}/.nvm/versions/node" ]; then
+  NVM_BIN="$(ls -d "${HOME}/.nvm/versions/node/"*/bin 2>/dev/null | tail -n 1 || true)"
+  if [ -n "$NVM_BIN" ]; then export PATH="$NVM_BIN:$PATH"; fi
+fi
+PY="${CFDRIVER_PYTHON:-python3}"
+exec "$PY" "$REPO_ROOT/driver/v35/driver.py" "$@"

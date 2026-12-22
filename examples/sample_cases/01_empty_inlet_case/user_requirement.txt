@@ -1,0 +1,1 @@
+Incompressible pump channel with prescribed inlet mass flow rate 0.03473 kg/s up to t = 1 s.

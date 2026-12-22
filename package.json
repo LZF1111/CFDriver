@@ -1,0 +1,17 @@
+{
+  "name": "cfdriver",
+  "version": "1.0.0",
+  "description": "CFDriver: Zero-reference neuro-symbolic CFD verification and adaptive computational decision runtime for OpenFOAM",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "cfdriver-cli": "./driver/cli/cfdriver_cli.mjs"
+  },
+  "scripts": {
+    "test": "python examples/run_quickstart_demo.py",
+    "verify-demo": "node ./driver/cli/cfdriver_cli.mjs verify ./examples/sample_cases/02_sa_wall_fault_case"
+  }
+}

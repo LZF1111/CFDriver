@@ -1,0 +1,19 @@
+{
+  "profile_id": "foambench.basic.v1",
+  "dataset": "basic",
+  "benchmark_path": "benchmarks/basic_cases.json",
+  "reference_qois_path": "benchmarks/basic_reference_qois.json",
+  "membership": {
+    "expected_case_count": 110,
+    "case_id_style": "family_variant"
+  },
+  "qoi": {
+    "extractor": "field",
+    "required_fraction": 1.0
+  },
+  "numerical": {
+    "contract": "physics_grounded_qoi.v1",
+    "steady_qoi_plateau": true,
+    "reference_statistics_path": "benchmarks/reference_statistics/basic.json"
+  }
+}

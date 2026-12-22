@@ -1,0 +1,266 @@
+{
+  "schema_version": "foambench.qoi.design",
+  "status": "executable_reference_contract",
+  "frozen_reference_unchanged": true,
+  "scope": "Extended FoamBench scientific QoI contract",
+  "global_policy": {
+    "principal_qoi_is": "the declared physical response of the task, not a generic field extreme or output-availability fallback",
+    "acceptance_model": "Every principal response must satisfy its reference-anchored task-response contract and any declared reference-independent physical bounds. Both are reported explicitly and must pass jointly.",
+    "fallback_policy": "A fallback proxy may be reported as diagnostic or coverage evidence, but never silently replaces a principal QoI.",
+    "conditional_policy": "A conditional QoI is mandatory only when its declared applicability evidence is retained. Missing applicability evidence is reported as unavailable and never counted as a passed physical criterion.",
+    "branch_policy": "Cases are aggregated only with cases sharing the same response definition and branch. Variant relations are scored separately from absolute reference agreement.",
+    "time_policy": "Every history QoI declares endpoint, event, steady-window, or transient-trajectory semantics. Full-history means are not a default.",
+    "tolerance_policy": {
+      "global_default_percent": null,
+      "steady_scalar": "max(3*sigma_repeat, discretization_envelope, measurement_floor)",
+      "profile": "normalized L1/L2/Linf error with a declared reference norm and spatial window",
+      "event_location": "max(3*sigma_event, 2*local_cell_size, physical_measurement_floor)",
+      "trajectory": "time-aligned normalized RMSE plus event-time error",
+      "provisional_rule": "If repeatability and discretization evidence are unavailable, the result is provisional and cannot be called strict scientific validation."
+    },
+    "required_provenance": [
+      "source_fields_or_postprocessing_file",
+      "patch_region_or_probe_definition",
+      "unit_and_normalization",
+      "time_window_or_event_rule",
+      "method_version",
+      "reference_uncertainty_or_provisional_flag"
+    ]
+  },
+  "families": [
+    {
+      "family": "ERCOFTA_pump",
+      "scientific_question": "Does the rotating pump surrogate produce the intended pressure/flow response under speed, pressure, mesh, model, and transient branches?",
+      "branches": [
+        {
+          "id": "steady_pressure_flow",
+          "cases": ["1", "2", "3", "4", "6", "7", "8", "10"],
+          "principal_qois": [
+            {"name": "pressure_rise", "definition": "outlet-minus-inlet area-averaged static-pressure difference on the explicitly named patches", "source": "inlet/outlet patchAverage(p) outputs", "aggregation": "time-aligned saved history"},
+            {"name": "mass_flow_rate", "definition": "signed mass or volumetric flow from the explicitly named inlet flux, preserving phi dimensions", "source": "inlet face flux", "aggregation": "saved history; inlet/outlet conservation remains diagnostic until both fluxes are retained"}
+          ],
+          "diagnostics": ["shaft_torque", "shaft_power", "mass_balance_residual", "rotor_zone_extent"],
+          "relations": ["speed-response branch", "outlet-pressure branch", "mesh/rotor-zone sensitivity"]
+        },
+        {
+          "id": "transient_pressure_flow",
+          "cases": ["5", "9"],
+          "principal_qois": [
+            {"name": "pressure_rise_history", "definition": "time-aligned pressure-rise history between declared inlet/outlet patches", "aggregation": "trajectory over declared transient window"}
+          ],
+          "diagnostics": ["shaft_torque_history", "mass_balance_residual"]
+        }
+      ],
+      "forbidden_principal_proxies": ["domain_pressure_span", "global_p_min_max", "unweighted_internal_pressure_range"]
+    },
+    {
+      "family": "MRF_stirredReactor",
+      "scientific_question": "How do impeller rotation, rheology, baffles, mesh, and rotating formulation change mixer power and phase/interface response?",
+      "branches": [
+        {
+          "id": "single_phase_mixing",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9"],
+          "principal_qois": [
+            {"name": "volume_average_speed_final", "definition": "cell-volume-weighted final-time average velocity magnitude", "source": "retained U and cell volumes; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"}
+          ],
+          "diagnostics": ["stirrer_power_history", "volume_average_speed_history", "circulation", "mass_balance_residual"],
+          "relations": ["speed scaling", "mesh convergence", "baffle/model/sliding-mesh paired comparison"]
+        },
+        {
+          "id": "two_phase_interface",
+          "cases": ["10"],
+          "principal_qois": [
+            {"name": "volume_average_speed_history", "definition": "cell-volume-weighted domain average of velocity magnitude over the saved reference time window", "source": "U and cell volumes", "aggregation": "time-aligned trajectory"},
+            {"name": "volume_speed_rms_history", "definition": "cell-volume-weighted RMS spatial fluctuation of velocity magnitude about its instantaneous domain mean", "source": "U and cell volumes", "aggregation": "time-aligned trajectory"}
+          ],
+          "diagnostics": ["phase_volume_conservation", "interface_centroid", "phase_fraction_by_region"]
+        }
+      ],
+      "forbidden_principal_proxies": ["alpha_minimum_history", "global_alpha_minimum", "unrelated_phase_extreme"]
+    },
+    {
+      "family": "aerofoilNACA0012",
+      "scientific_question": "How do Mach number, angle of attack, turbulence model, mesh, and transient treatment change aerodynamic loads?",
+      "branches": [
+        {
+          "id": "aerodynamic_loads",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+          "principal_qois": [
+            {"name": "Cd", "definition": "drag coefficient from the forceCoeffs header-addressed Cd column", "source": "declared aerofoil wall patches and drag direction", "aggregation": "steady-window mean, or transient mean plus RMS"},
+            {"name": "Cl", "definition": "lift coefficient from the header-addressed Cl column", "source": "declared wall patches and lift direction", "aggregation": "same window"},
+            {"name": "Cm", "definition": "moment coefficient about declared reference center and pitch axis", "source": "forceCoeffs output", "aggregation": "same window"}
+          ],
+          "diagnostics": ["surface_pressure_coefficient_profile", "separation_location", "residual_and_force_plateau"],
+          "relations": ["Mach response", "angle-of-attack load trend", "mesh convergence", "model comparison"]
+        }
+      ],
+      "extractor_requirements": ["parse forceCoeffs header by field name; never assume row index", "verify dragDir, liftDir, Aref, lRef, CofR", "do not compare a transient endpoint to a steady-window reference"]
+    },
+    {
+      "family": "compressibleBubbleCollapse",
+      "scientific_question": "How do pressure, bubble geometry, density ratio, wall distance, mesh, and compressibility change bubble-collapse dynamics?",
+      "branches": [
+        {
+          "id": "collapse_dynamics",
+          "cases": ["1", "3", "4", "5", "6", "7", "8", "9"],
+          "principal_qois": [
+            {"name": "equivalent_radius_final", "definition": "final radius from connected gas-phase volume, R=(3V/(4*pi))^(1/3) in 3D or the declared 2D area-equivalent convention", "source": "gas-phase alpha and cell volumes; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"},
+            {"name": "final_component_count", "definition": "number of retained connected gas components at the final saved field", "source": "gas-phase alpha and cell connectivity", "aggregation": "final saved field"}
+          ],
+          "diagnostics": ["bubble_centroid_history", "bubble_count", "interface_area", "minimum_pressure", "phase_volume_conservation"],
+          "relations": ["ambient-pressure trend", "wall-distance effect", "mesh/AMR convergence"]
+        },
+        {
+          "id": "materialized_single_bubble_response",
+          "cases": ["2"],
+          "principal_qois": [
+            {"name": "equivalent_radius_final", "definition": "final connected-gas equivalent radius for the single 50 um bubble actually materialized by setFieldsDict", "source": "gas-phase alpha and cell volumes; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"},
+            {"name": "final_component_count", "definition": "number of retained connected gas components at the final saved field", "source": "gas-phase alpha and cell connectivity", "aggregation": "final saved field"}
+          ],
+          "diagnostics": ["collapse_time_censored_diagnostic", "bubble_centroid_history", "phase_volume_conservation"],
+          "relations": []
+        },
+        {
+          "id": "axisymmetric_ring_interaction",
+          "cases": ["10"],
+          "principal_qois": [
+            {"name": "equivalent_radius_final", "definition": "final connected gas-region equivalent radius under the materialized axisymmetric wedge convention", "source": "gas-phase alpha and cell volumes with wedge volume factor; measurement-only C/Vc preparation is permitted", "aggregation": "component-preserving final field"},
+            {"name": "final_component_count", "definition": "number of retained connected gas components at the final saved field", "source": "gas-phase alpha and cell connectivity", "aggregation": "final saved field"}
+          ],
+          "diagnostics": ["component_count", "collapse_time_censored_diagnostic", "phase_volume_conservation"],
+          "relations": ["axisymmetric connected-region interaction"]
+        }
+      ],
+      "extractor_requirements": ["identify gas phase explicitly", "use connected components when multiple bubbles exist", "do not use global alpha minimum as a bubble-response substitute"]
+    },
+    {
+      "family": "drivaerFastback",
+      "scientific_question": "How do speed, mesh, wheel/ground treatment, turbulence model, and DDES treatment change vehicle aerodynamic loads?",
+      "branches": [
+        {
+          "id": "steady_aerodynamic_loads",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9"],
+          "principal_qois": [
+            {"name": "Cd", "definition": "header-addressed drag coefficient for body, wheels, and declared force patches", "source": "forceCoeffs", "aggregation": "last steady window"},
+            {"name": "Cl", "definition": "header-addressed lift coefficient", "source": "forceCoeffs", "aggregation": "last steady window"},
+            {"name": "Cm", "definition": "header-addressed moment coefficient about declared center", "source": "forceCoeffs", "aggregation": "last steady window"}
+          ],
+          "relations": ["speed scaling", "mesh convergence", "wheel/ground treatment comparison", "turbulence-model comparison"]
+        },
+        {
+          "id": "transient_ddes",
+          "cases": ["10"],
+          "principal_qois": [
+            {"name": "Cd_mean", "definition": "time mean over statistically stationary DDES window", "source": "forceCoeffs", "aggregation": "stationary-window mean"},
+            {"name": "Cd_rms", "definition": "RMS fluctuation over the same window", "source": "forceCoeffs", "aggregation": "stationary-window RMS"}
+          ],
+          "diagnostics": ["Cl_mean", "Cl_rms", "dominant_force_frequency", "stationarity_test"]
+        }
+      ],
+      "extractor_requirements": ["parse forceCoeffs headers and reference quantities", "do not compare DDES endpoint to steady reference", "report body/wheel patch coverage"]
+    },
+    {
+      "family": "nozzleCDV",
+      "scientific_question": "How do back pressure, mesh, discretisation, boundary specification, solver, turbulence, and dimension change nozzle flow structure and mass-flow response?",
+      "branches": [
+        {
+          "id": "shock_present",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+          "principal_qois": [
+            {"name": "mass_flow_rate", "definition": "signed mass flux through the declared inlet section, preserving operating-point branches and the OpenFOAM phi sign", "source": "section face flux with phi dimensions [1 0 -1 0 0 0 0]", "aggregation": "final saved time per operating-point branch"}
+          ],
+          "conditional_qois": [
+            {"name": "shock_location", "condition": "a retained named centerline or versioned shock-detector output resolves one discontinuity", "definition": "location of maximum pressure-gradient or density-gradient on the declared centerline", "missing_evidence_status": "unavailable_not_passed"},
+            {"name": "pressure_ratio", "condition": "named inlet/outlet thermodynamic evidence and its static-or-total convention are retained", "definition": "declared static or total pressure ratio", "missing_evidence_status": "unavailable_not_passed"}
+          ],
+          "relations": ["back-pressure shock movement", "mesh convergence", "solver/discretisation comparison", "axisymmetric-vs-planar geometry"]
+        }
+      ],
+      "forbidden_principal_proxies": ["global_pressure_span", "pressure_min_max_without_section_or_centerline_definition"]
+    },
+    {
+      "family": "riemann2D",
+      "scientific_question": "How do numerical choices alter a four-quadrant compressible interaction while preserving the known/reference solution structure?",
+      "branches": [
+        {
+          "id": "profile_and_event_error",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+          "principal_qois": [
+            {"name": "centerline_profiles", "definition": "named rho, p, T, and velocity profiles on fixed horizontal and vertical centerlines", "source": "named sample profiles", "aggregation": "declared final time or aligned time; L1 and Linf errors are computed by the comparison layer"},
+            {"name": "event_locations", "definition": "declared shock, contact, and rarefaction feature locations from the versioned feature detector", "source": "feature detector on centerline profiles", "aggregation": "same time; location error is computed by the comparison layer"}
+          ],
+          "diagnostics": ["rho_min", "p_min", "positivity_failures", "mass_momentum_energy_balance", "parallel_difference_norm"],
+          "relations": ["mesh convergence", "Courant sensitivity", "flux/limiter comparison", "domain-size sensitivity", "restart/decomposition invariance"]
+        }
+      ],
+      "extractor_requirements": ["the reference profile and variable columns must be explicit", "a sampled value or last column is never called error without candidate-reference subtraction", "feature detector and sampling coordinates are versioned"]
+    },
+    {
+      "family": "risingBubble",
+      "scientific_question": "How do mesh, interface treatment, density/viscosity, gravity, and solver choices change bubble rise and deformation?",
+      "branches": [
+        {
+          "id": "bubble_trajectory",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+          "principal_qois": [
+            {"name": "bubble_centroid_y_final", "definition": "final volume-weighted centroid of the connected gas region from alpha threshold", "source": "gas-phase alpha and cell volumes; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"},
+            {"name": "equivalent_radius_final", "definition": "final connected gas-region equivalent radius", "source": "gas-phase alpha and cell volumes; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"},
+            {"name": "shape_aspect_ratio_final", "definition": "final principal-axis aspect ratio of the connected gas region", "source": "gas-phase alpha geometry and cell centres; measurement-only C/Vc preparation is permitted", "aggregation": "final saved field"}
+          ],
+          "diagnostics": ["bubble_centroid_y_history", "rise_velocity", "shape_aspect_ratio_history", "equivalent_diameter", "phase_volume_conservation", "interface_area", "breakup_or_coalescence_events"],
+          "relations": ["mesh convergence", "surface-tension/gravity branch", "density/viscosity branch", "solver/interface-scheme comparison"]
+        }
+      ],
+      "extractor_requirements": ["identify gas phase and connected component explicitly", "do not use global alpha minimum", "preserve transient histories rather than averaging all times into one scalar"]
+    },
+    {
+      "family": "supersonicCrossJet",
+      "scientific_question": "How do Mach number, jet/mainflow pressure ratio, injection angle, mesh, schemes, and solver formulation change jet penetration and shock structure?",
+      "branches": [
+        {
+          "id": "jet_trajectory_and_shock",
+          "cases": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+          "principal_qois": [
+            {"name": "jet_to_mainstream_mass_flux_ratio", "definition": "absolute ratio of the explicit phi mass flux through inlet2 to inlet1 at the final saved time", "source": "inlet1 and inlet2 patch fluxes; phi dimensions must be mass/time", "aggregation": "final saved time with branches kept separate"},
+            {"name": "interior_pressure_span", "definition": "max(p)-min(p) in the declared internal shock-search window -1<=x<=1 and 0.1<=y<=0.95", "source": "final retained p field and cell centres; uniform p fields are expanded over the retained cells", "aggregation": "final saved field; boundary cells outside the search window are excluded"}
+          ],
+          "diagnostics": ["jet_centerline_trajectory", "section_pressure_ratio", "shock_strength", "mass_balance_residual"],
+          "relations": ["Mach trend", "pressure-ratio trend", "injection-angle trend", "mesh/scheme/solver sensitivity"]
+        }
+      ],
+      "extractor_requirements": ["declare the jet-identifying field or momentum criterion", "declare section coordinates and interpolation", "do not use global pressure span as principal response"]
+    },
+    {
+      "family": "yPlusVerification",
+      "scientific_question": "Does the wall-normal velocity profile and first-cell wall resolution agree with the declared turbulent-wall-law or low-Reynolds-number verification target?",
+      "branches": [
+        {
+          "id": "wall_law_profile",
+          "cases": ["1", "2", "8", "9"],
+          "principal_qois": [
+            {"name": "first_cell_yplus", "definition": "wall-normal y+ of first cell center on the declared wall patch", "source": "wall distance and wall shear, or an explicitly named wall-normal profile with y+", "aggregation": "patch/profile endpoint"}
+          ],
+          "diagnostics": ["spalding_log_rmse", "achieved_Re_tau", "u_tau", "profile_residual_by_yplus_bin"],
+          "relations": ["mesh resolution", "turbulence-model comparison"]
+        },
+        {
+          "id": "low_re_profile",
+          "cases": ["3", "4", "5", "6", "7"],
+          "principal_qois": [
+            {"name": "first_cell_yplus", "definition": "first-cell wall resolution on the declared wall patch", "source": "wall distance and wall shear, or an explicitly named wall-normal profile with y+", "aggregation": "patch/profile endpoint"}
+          ],
+          "diagnostics": ["spalding_log_rmse", "achieved_Re_tau", "wall_shear_distribution", "boundedness"]
+        },
+        {
+          "id": "multi_reynolds_branch",
+          "cases": ["10"],
+          "principal_qois": [
+            {"name": "branchwise_wall_law_metrics", "definition": "Spalding log-RMSE and first-cell yPlus preserved separately for Re_tau_180, Re_tau_395, and Re_tau_590 viscosity branches", "source": "branch-labelled spalding_comparison.raw or explicitly named branch profiles", "aggregation": "no cross-branch averaging"}
+          ],
+          "diagnostics": ["branchwise_achieved_Re_tau", "branchwise_first_cell_yplus"]
+        }
+      ],
+      "extractor_requirements": ["use spalding_comparison.raw residual by name only as an intermediate evidence source", "recompute/verify u_tau, nu, y+, U+, and valid y+ range", "never let a U_z column or an all-zero placeholder define profile error"]
+    }
+  ]
+}

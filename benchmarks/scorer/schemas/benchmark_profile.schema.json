@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "benchmark_profile.schema.json",
+  "title": "FoamBench Evaluation Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_id",
+    "dataset",
+    "benchmark_path",
+    "reference_qois_path",
+    "membership",
+    "qoi",
+    "numerical"
+  ],
+  "properties": {
+    "profile_id": {"type": "string", "minLength": 1},
+    "dataset": {"type": "string", "minLength": 1},
+    "benchmark_path": {"type": "string", "minLength": 1},
+    "reference_qois_path": {"type": "string", "minLength": 1},
+    "reference_run_root": {"type": "string", "minLength": 1},
+    "membership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["expected_case_count", "case_id_style"],
+      "properties": {
+        "expected_case_count": {"type": "integer", "minimum": 1},
+        "case_id_style": {"enum": ["family_variant", "case_name"]}
+      }
+    },
+    "qoi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["extractor", "required_fraction"],
+      "properties": {
+        "extractor": {"enum": ["field", "extended"]},
+        "required_fraction": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}
+      }
+    },
+    "numerical": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["contract"],
+      "properties": {
+        "contract": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

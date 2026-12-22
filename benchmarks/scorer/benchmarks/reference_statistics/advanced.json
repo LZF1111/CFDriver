@@ -1,0 +1,754 @@
+{
+  "schema_version": "easyfoam.reference_statistics.v1",
+  "parser_contract": {
+    "final_window_fraction": 0.2,
+    "minimum_final_window_samples": 5,
+    "final_linear_residual": {
+      "reference_factor": 10.0,
+      "absolute_floor": 0.001
+    },
+    "initial_residual": {
+      "reference_factor": 10.0,
+      "absolute_floor": 0.001
+    },
+    "courant_final_p95": {
+      "reference_factor": 3.0,
+      "absolute_floor": 1.0
+    },
+    "courant_peak": {
+      "reference_factor": 3.0,
+      "absolute_floor": 2.0
+    },
+    "continuity_global_p95": {
+      "reference_factor": 10.0,
+      "absolute_floor": 1e-05
+    },
+    "continuity_cumulative_final": {
+      "reference_factor": 10.0,
+      "absolute_floor": 0.001
+    }
+  },
+  "notes": "Exact numeric outputs of the existing parser; empty objects preserve unavailable source reference diagnostics.",
+  "cases": {
+    "Cavity_LES": {
+      "log_paths": [
+        "reference/advanced/Cavity_LES/log.blockMesh",
+        "reference/advanced/Cavity_LES/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 10000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 9.711211045e-05,
+          "final_final_window_p95": 3.26750965e-07
+        },
+        "Uy": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 9.454523474999998e-05,
+          "final_final_window_p95": 2.3178064999999995e-07
+        },
+        "k": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.000158224749,
+          "final_final_window_p95": 5.9913584e-07
+        },
+        "p": {
+          "sample_count": 4000,
+          "initial_final_window_p95": 0.0001477765745,
+          "final_final_window_p95": 1.417127335e-06
+        }
+      },
+      "initial_residual_final_window_p95": 0.000158224749,
+      "final_residual_final_window_p95": 1.417127335e-06,
+      "courant_count": 2001,
+      "courant_peak": 0.32094299,
+      "courant_final_window_p95": 0.32037435,
+      "continuity_count": 2000,
+      "continuity_global_final_window_p95": 7.377479164999997e-19,
+      "continuity_cumulative_final": 1.1005666e-17
+    },
+    "Cavity_SA": {
+      "log_paths": [
+        "reference/advanced/Cavity_SA/log.blockMesh",
+        "reference/advanced/Cavity_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 10000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.00019402018949999996,
+          "final_final_window_p95": 6.91194459e-07
+        },
+        "Uy": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.000181376713,
+          "final_final_window_p95": 5.57978297e-07
+        },
+        "nuTilda": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "p": {
+          "sample_count": 4000,
+          "initial_final_window_p95": 0.00033166112099999997,
+          "final_final_window_p95": 2.9067465049999997e-06
+        }
+      },
+      "initial_residual_final_window_p95": 0.00033166112099999997,
+      "final_residual_final_window_p95": 2.9067465049999997e-06,
+      "courant_count": 2001,
+      "courant_peak": 0.35518847,
+      "courant_final_window_p95": 0.3546801,
+      "continuity_count": 2000,
+      "continuity_global_final_window_p95": 9.538219654999983e-19,
+      "continuity_cumulative_final": 6.4601633e-18
+    },
+    "Cavity_geometry_1": {
+      "log_paths": [
+        "reference/advanced/Cavity_geometry_1/log.blockMesh",
+        "reference/advanced/Cavity_geometry_1/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 10000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.0010947085399999998,
+          "final_final_window_p95": 1.4759161799999999e-08
+        },
+        "Uy": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.001142301025,
+          "final_final_window_p95": 1.9959577699999997e-08
+        },
+        "nuTilda": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "p": {
+          "sample_count": 4000,
+          "initial_final_window_p95": 0.0025084440849999995,
+          "final_final_window_p95": 1.9303656299999994e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.0025084440849999995,
+      "final_residual_final_window_p95": 1.9303656299999994e-05,
+      "courant_count": 2001,
+      "courant_peak": 0.35961209,
+      "courant_final_window_p95": 0.35947972,
+      "continuity_count": 2000,
+      "continuity_global_final_window_p95": 3.956509194999995e-19,
+      "continuity_cumulative_final": 4.0957609e-18
+    },
+    "Cylinder_LES": {
+      "log_paths": [
+        "reference/advanced/Cylinder_LES/log.blockMesh",
+        "reference/advanced/Cylinder_LES/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 1000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.000746883927,
+          "final_final_window_p95": 3.098353665e-07
+        },
+        "Uy": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.000720012296,
+          "final_final_window_p95": 3.60728519e-07
+        },
+        "k": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.0034556617349999997,
+          "final_final_window_p95": 4.51715564e-07
+        },
+        "p": {
+          "sample_count": 400,
+          "initial_final_window_p95": 0.002235021455,
+          "final_final_window_p95": 1.5450302649999998e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.0034556617349999997,
+      "final_residual_final_window_p95": 1.5450302649999998e-05,
+      "courant_count": 201,
+      "courant_peak": 0.10825171,
+      "courant_final_window_p95": 0.10801772,
+      "continuity_count": 200,
+      "continuity_global_final_window_p95": 3.5586283049999985e-13,
+      "continuity_cumulative_final": 5.3517996e-11
+    },
+    "Cylinder_SA": {
+      "log_paths": [
+        "reference/advanced/Cylinder_SA/log.blockMesh",
+        "reference/advanced/Cylinder_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 1000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.000746955058,
+          "final_final_window_p95": 3.0976091650000003e-07
+        },
+        "Uy": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.0007200399715,
+          "final_final_window_p95": 3.6065835e-07
+        },
+        "nuTilda": {
+          "sample_count": 200,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "p": {
+          "sample_count": 400,
+          "initial_final_window_p95": 0.00222708194,
+          "final_final_window_p95": 1.5411780849999998e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.00222708194,
+      "final_residual_final_window_p95": 1.5411780849999998e-05,
+      "courant_count": 201,
+      "courant_peak": 0.10825261,
+      "courant_final_window_p95": 0.10801862,
+      "continuity_count": 200,
+      "continuity_global_final_window_p95": 3.5601355099999986e-13,
+      "continuity_cumulative_final": 5.3603109e-11
+    },
+    "Diamond_Obstacle_KOMEGASST": {
+      "log_paths": [
+        "reference/advanced/Diamond_Obstacle_KOMEGASST/log.blockMesh",
+        "reference/advanced/Diamond_Obstacle_KOMEGASST/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 5,
+      "residual_record_count": 35202,
+      "residuals": {
+        "Ux": {
+          "sample_count": 5867,
+          "initial_final_window_p95": 0.000109441909,
+          "final_final_window_p95": 2.29843189e-09
+        },
+        "Uy": {
+          "sample_count": 5867,
+          "initial_final_window_p95": 0.0001613450095,
+          "final_final_window_p95": 3.043542755e-09
+        },
+        "k": {
+          "sample_count": 5867,
+          "initial_final_window_p95": 5.549506415e-05,
+          "final_final_window_p95": 9.115867085e-10
+        },
+        "omega": {
+          "sample_count": 5867,
+          "initial_final_window_p95": 0.00042760866049999997,
+          "final_final_window_p95": 6.662087045000001e-10
+        },
+        "p": {
+          "sample_count": 11734,
+          "initial_final_window_p95": 0.00155287374,
+          "final_final_window_p95": 1.28402793e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.00155287374,
+      "final_residual_final_window_p95": 1.28402793e-05,
+      "courant_count": 5868,
+      "courant_peak": 1.3621795,
+      "courant_final_window_p95": 0.199941871,
+      "continuity_count": 5867,
+      "continuity_global_final_window_p95": 4.656122399999999e-14,
+      "continuity_cumulative_final": 7.9416838e-11
+    },
+    "Diamond_Obstacle_SA": {
+      "log_paths": [
+        "reference/advanced/Diamond_Obstacle_SA/log.blockMesh",
+        "reference/advanced/Diamond_Obstacle_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 6525,
+      "residuals": {
+        "Ux": {
+          "sample_count": 1305,
+          "initial_final_window_p95": 0.015842487,
+          "final_final_window_p95": 8.1462115e-07
+        },
+        "Uy": {
+          "sample_count": 1305,
+          "initial_final_window_p95": 0.021343282,
+          "final_final_window_p95": 9.072208e-07
+        },
+        "nuTilda": {
+          "sample_count": 1305,
+          "initial_final_window_p95": 0.0020102579,
+          "final_final_window_p95": 7.9271713e-07
+        },
+        "p": {
+          "sample_count": 2610,
+          "initial_final_window_p95": 0.9256737405,
+          "final_final_window_p95": 0.007557671655
+        }
+      },
+      "initial_residual_final_window_p95": 0.9256737405,
+      "final_residual_final_window_p95": 0.007557671655,
+      "courant_count": 1306,
+      "courant_peak": 68.108974,
+      "courant_final_window_p95": 1.02629015,
+      "continuity_count": 1305,
+      "continuity_global_final_window_p95": 1.1792429e-11,
+      "continuity_cumulative_final": 4.536451e-10
+    },
+    "Double_Square_SA": {
+      "log_paths": [
+        "reference/advanced/Double_Square_SA/log.blockMesh",
+        "reference/advanced/Double_Square_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 5935,
+      "residuals": {
+        "Ux": {
+          "sample_count": 1187,
+          "initial_final_window_p95": 0.0016746495449999998,
+          "final_final_window_p95": 9.947735039999998e-07
+        },
+        "Uy": {
+          "sample_count": 1187,
+          "initial_final_window_p95": 0.004093492525,
+          "final_final_window_p95": 7.670870245e-09
+        },
+        "nuTilda": {
+          "sample_count": 1187,
+          "initial_final_window_p95": 0.001770643805,
+          "final_final_window_p95": 3.20259346e-07
+        },
+        "p": {
+          "sample_count": 2374,
+          "initial_final_window_p95": 0.0329880617,
+          "final_final_window_p95": 0.00023515728399999997
+        }
+      },
+      "initial_residual_final_window_p95": 0.0329880617,
+      "final_residual_final_window_p95": 0.00023515728399999997,
+      "courant_count": 1188,
+      "courant_peak": 0.9183536,
+      "courant_final_window_p95": 0.29968409549999997,
+      "continuity_count": 1187,
+      "continuity_global_final_window_p95": 8.69766001e-12,
+      "continuity_cumulative_final": 7.1833593e-11
+    },
+    "Rectangular_Obstacle_KOMEGASST": {
+      "log_paths": [
+        "reference/advanced/Rectangular_Obstacle_KOMEGASST/log.blockMesh",
+        "reference/advanced/Rectangular_Obstacle_KOMEGASST/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 5,
+      "residual_record_count": 36036,
+      "residuals": {
+        "Ux": {
+          "sample_count": 6006,
+          "initial_final_window_p95": 0.00023636746300000002,
+          "final_final_window_p95": 8.62097952e-08
+        },
+        "Uy": {
+          "sample_count": 6006,
+          "initial_final_window_p95": 0.000380731956,
+          "final_final_window_p95": 1.324900035e-07
+        },
+        "k": {
+          "sample_count": 6006,
+          "initial_final_window_p95": 0.0002079608265,
+          "final_final_window_p95": 7.14533326e-08
+        },
+        "omega": {
+          "sample_count": 6006,
+          "initial_final_window_p95": 0.0005861115905,
+          "final_final_window_p95": 7.508960045e-09
+        },
+        "p": {
+          "sample_count": 12012,
+          "initial_final_window_p95": 0.00977056097,
+          "final_final_window_p95": 7.61948057e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.00977056097,
+      "final_residual_final_window_p95": 7.61948057e-05,
+      "courant_count": 6007,
+      "courant_peak": 1.0,
+      "courant_final_window_p95": 0.19994495899999998,
+      "continuity_count": 6006,
+      "continuity_global_final_window_p95": 4.13746392e-14,
+      "continuity_cumulative_final": 1.291727e-11
+    },
+    "Rectangular_Obstacle_SA": {
+      "log_paths": [
+        "reference/advanced/Rectangular_Obstacle_SA/log.blockMesh",
+        "reference/advanced/Rectangular_Obstacle_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 31325,
+      "residuals": {
+        "Ux": {
+          "sample_count": 6265,
+          "initial_final_window_p95": 0.0002975817519999993,
+          "final_final_window_p95": 3.3120170399999824e-08
+        },
+        "Uy": {
+          "sample_count": 6265,
+          "initial_final_window_p95": 0.000446331173999999,
+          "final_final_window_p95": 4.536341799999972e-08
+        },
+        "nuTilda": {
+          "sample_count": 6265,
+          "initial_final_window_p95": 0.00029930097999999935,
+          "final_final_window_p95": 2.9795581199999953e-09
+        },
+        "p": {
+          "sample_count": 12530,
+          "initial_final_window_p95": 0.009977611775,
+          "final_final_window_p95": 6.984015724999999e-05
+        }
+      },
+      "initial_residual_final_window_p95": 0.009977611775,
+      "final_residual_final_window_p95": 6.984015724999999e-05,
+      "courant_count": 6266,
+      "courant_peak": 1.0,
+      "courant_final_window_p95": 0.1999793525,
+      "continuity_count": 6265,
+      "continuity_global_final_window_p95": 5.819250079999998e-14,
+      "continuity_cumulative_final": 2.116872e-11
+    },
+    "counterFlowFlame2D_KE": {
+      "log_paths": [
+        "reference/advanced/counterFlowFlame2D_KE/log.blockMesh",
+        "reference/advanced/counterFlowFlame2D_KE/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 11,
+      "residual_record_count": 50974,
+      "residuals": {
+        "CH4": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 8.750002040000001e-05,
+          "final_final_window_p95": 1.42803816e-09
+        },
+        "CO2": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 0.00018904271,
+          "final_final_window_p95": 2.66208484e-09
+        },
+        "H2O": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 0.00018904271,
+          "final_final_window_p95": 2.66208484e-09
+        },
+        "O2": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 7.213486059999999e-05,
+          "final_final_window_p95": 6.07920654e-10
+        },
+        "Ux": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 7.87910734e-05,
+          "final_final_window_p95": 1.37523756e-09
+        },
+        "Uy": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 3.984198340000001e-05,
+          "final_final_window_p95": 2.703601440000013e-09
+        },
+        "epsilon": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 0.00145156356,
+          "final_final_window_p95": 1.00783212e-09
+        },
+        "h": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 0.000110455834,
+          "final_final_window_p95": 1.9361546e-09
+        },
+        "k": {
+          "sample_count": 3641,
+          "initial_final_window_p95": 0.0011613905,
+          "final_final_window_p95": 1.04567534e-09
+        },
+        "p": {
+          "sample_count": 7282,
+          "initial_final_window_p95": 0.0019475136400000034,
+          "final_final_window_p95": 1.1923975600000003e-05
+        },
+        "rho": {
+          "sample_count": 10923,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        }
+      },
+      "initial_residual_final_window_p95": 0.0019475136400000034,
+      "final_residual_final_window_p95": 1.1923975600000003e-05,
+      "courant_count": 3642,
+      "courant_peak": 0.40082159,
+      "courant_final_window_p95": 0.399757582,
+      "continuity_count": 7282,
+      "continuity_global_final_window_p95": 1.4922402400000007e-09,
+      "continuity_cumulative_final": 4.5106238e-05
+    },
+    "counterFlowFlame2D_SA": {
+      "log_paths": [
+        "reference/advanced/counterFlowFlame2D_SA/log.blockMesh",
+        "reference/advanced/counterFlowFlame2D_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 10,
+      "residual_record_count": 23439,
+      "residuals": {
+        "CH4": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 2.6391929e-06,
+          "final_final_window_p95": 9.4469739e-09
+        },
+        "CO2": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 3.3571486e-05,
+          "final_final_window_p95": 7.7177347e-09
+        },
+        "H2O": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 3.3571486e-05,
+          "final_final_window_p95": 7.7177347e-09
+        },
+        "O2": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 1.3289908e-06,
+          "final_final_window_p95": 9.351643e-09
+        },
+        "Ux": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 2.3460969e-06,
+          "final_final_window_p95": 9.2996874e-09
+        },
+        "Uy": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 1.8771266e-06,
+          "final_final_window_p95": 9.323513e-09
+        },
+        "h": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 6.6130444e-06,
+          "final_final_window_p95": 1.4809842e-09
+        },
+        "nuTilda": {
+          "sample_count": 1803,
+          "initial_final_window_p95": 2.663087e-05,
+          "final_final_window_p95": 8.050003e-09
+        },
+        "p": {
+          "sample_count": 3606,
+          "initial_final_window_p95": 3.83313144e-05,
+          "final_final_window_p95": 1.1558051049999998e-07
+        },
+        "rho": {
+          "sample_count": 5409,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        }
+      },
+      "initial_residual_final_window_p95": 3.83313144e-05,
+      "final_residual_final_window_p95": 1.1558051049999998e-07,
+      "courant_count": 1804,
+      "courant_peak": 0.40408131,
+      "courant_final_window_p95": 0.39993517,
+      "continuity_count": 3606,
+      "continuity_global_final_window_p95": 1.1940252699999998e-11,
+      "continuity_cumulative_final": 8.4822276e-06
+    },
+    "nozzleFlow2D_SA": {
+      "log_paths": [
+        "reference/advanced/nozzleFlow2D_SA/log.blockMesh",
+        "reference/advanced/nozzleFlow2D_SA/log.foamRun",
+        "reference/advanced/nozzleFlow2D_SA/log.refineMesh.1",
+        "reference/advanced/nozzleFlow2D_SA/log.refineMesh.2",
+        "reference/advanced/nozzleFlow2D_SA/log.setFields",
+        "reference/advanced/nozzleFlow2D_SA/log.topoSet.1",
+        "reference/advanced/nozzleFlow2D_SA/log.topoSet.2"
+      ],
+      "fatal_marker": true,
+      "nonfinite_marker": false,
+      "residual_field_count": 3,
+      "residual_record_count": 5237,
+      "residuals": {
+        "nuTilda": {
+          "sample_count": 1047,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "p_rgh": {
+          "sample_count": 4188,
+          "initial_final_window_p95": 0.0364265547,
+          "final_final_window_p95": 0.001214582285
+        },
+        "pcorr": {
+          "sample_count": 2,
+          "initial_final_window_p95": 0.9501078211899999,
+          "final_final_window_p95": 4.6481486500000005e-06
+        }
+      },
+      "initial_residual_final_window_p95": 0.9501078211899999,
+      "final_residual_final_window_p95": 0.001214582285,
+      "courant_count": 2096,
+      "courant_peak": 2.3220545,
+      "courant_final_window_p95": 0.50566789,
+      "continuity_count": 1047,
+      "continuity_global_final_window_p95": 2.8180039999999994e-12,
+      "continuity_cumulative_final": 1.9764248e-11
+    },
+    "obliqueShock_KE": {
+      "log_paths": [
+        "reference/advanced/obliqueShock_KE/log.blockMesh",
+        "reference/advanced/obliqueShock_KE/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 12980,
+      "residuals": {
+        "Ux": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "Uy": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "e": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "rho": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        }
+      },
+      "initial_residual_final_window_p95": 0.0,
+      "final_residual_final_window_p95": 0.0,
+      "courant_count": 3246,
+      "courant_peak": 0.20261918,
+      "courant_final_window_p95": 0.19989957349999998,
+      "continuity_count": 0,
+      "continuity_global_final_window_p95": null,
+      "continuity_cumulative_final": null
+    },
+    "obliqueShock_LES": {
+      "log_paths": [
+        "reference/advanced/obliqueShock_LES/log.blockMesh",
+        "reference/advanced/obliqueShock_LES/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 4,
+      "residual_record_count": 12980,
+      "residuals": {
+        "Ux": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "Uy": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "e": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        },
+        "rho": {
+          "sample_count": 3245,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        }
+      },
+      "initial_residual_final_window_p95": 0.0,
+      "final_residual_final_window_p95": 0.0,
+      "courant_count": 3246,
+      "courant_peak": 0.20261918,
+      "courant_final_window_p95": 0.19989957349999998,
+      "continuity_count": 0,
+      "continuity_global_final_window_p95": null,
+      "continuity_cumulative_final": null
+    },
+    "wedge_SA": {
+      "log_paths": [
+        "reference/advanced/wedge_SA/log.blockMesh",
+        "reference/advanced/wedge_SA/log.foamRun"
+      ],
+      "fatal_marker": false,
+      "nonfinite_marker": false,
+      "residual_field_count": 5,
+      "residual_record_count": 10000,
+      "residuals": {
+        "Ux": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 2.22697004e-05,
+          "final_final_window_p95": 4.22973749e-10
+        },
+        "Uy": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 1.57006435e-05,
+          "final_final_window_p95": 2.8159037799999995e-10
+        },
+        "e": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 6.984173389999999e-06,
+          "final_final_window_p95": 1.53442165e-10
+        },
+        "nuTilda": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.00027808314849999983,
+          "final_final_window_p95": 9.158176014999999e-10
+        },
+        "rho": {
+          "sample_count": 2000,
+          "initial_final_window_p95": 0.0,
+          "final_final_window_p95": 0.0
+        }
+      },
+      "initial_residual_final_window_p95": 0.00027808314849999983,
+      "final_residual_final_window_p95": 9.158176014999999e-10,
+      "courant_count": 2001,
+      "courant_peak": 0.20363753,
+      "courant_final_window_p95": 0.17544772,
+      "continuity_count": 0,
+      "continuity_global_final_window_p95": null,
+      "continuity_cumulative_final": null
+    }
+  }
+}
