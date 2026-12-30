@@ -4,6 +4,8 @@ const live = location.protocol === 'https:' && /^[a-f0-9]{64}$/.test(offer);
 const localPreview = location.protocol === 'file:' && offer === 'preview';
 const form = $('#accept');
 const identity = $('#identity');
+const invitation = $('#invitation');
+const pro = document.body.dataset.edition === 'pro';
 const submit = $('button[type="submit"]');
 const organization = form.elements.organization;
 const signer = form.elements.signer;
@@ -18,6 +20,12 @@ form.hidden = !live && !localPreview;
 if (live) {
   identity.disabled = false;
   identity.hidden = false;
+  if (pro) {
+    invitation.hidden = false;
+    invitation.disabled = false;
+    $('#sign-title').textContent = '专业版签署与兑换';
+    installer.textContent = '下载 PED Studio Pro · Windows x64';
+  }
 } else if (localPreview) {
   $('#sign-title').textContent = '试用流程预览';
   submit.textContent = '预览确认结果';
@@ -41,7 +49,7 @@ function showReceipt(result, submission) {
   $('#result-message').textContent = '下载链接限当前浏览器使用，10 分钟内有效，可下载一次。请保存回执。';
   const identityText = submission.organization ? `${submission.organization}，经办人：${submission.signer}` : submission.signer;
   const beijing = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', dateStyle: 'short', timeStyle: 'medium' });
-  const record = `试用方：${identityText}\n回执编号：${result.receipt}\n签署时间：${beijing.format(result.acceptedAt)} 北京时间\n试用截止：${beijing.format(result.trialEnds)} 北京时间`;
+  const record = `试用版本：${$('#release').textContent}\n试用方：${identityText}\n回执编号：${result.receipt}\n签署时间：${beijing.format(result.acceptedAt)} 北京时间\n试用截止：${beijing.format(result.trialEnds)} 北京时间`;
   $('#receipt').textContent = record;
   $('#digest').textContent = result.sha256;
   $('#delivery').hidden = false;
@@ -87,6 +95,10 @@ form.addEventListener('submit', async (event) => {
     return;
   }
   const submission = {offer, ...Object.fromEntries(new FormData(form))};
+  if (pro) {
+    submission.proCode = submission.proCode.trim();
+    form.elements.proCode.value = '';
+  }
   submission.signer = submission.signer.trim();
   if (submission.organization) submission.organization = submission.organization.trim();
   submit.disabled = true;
@@ -94,7 +106,7 @@ form.addEventListener('submit', async (event) => {
   submit.textContent = '正在确认签署…';
   $('#problem').textContent = '';
   try {
-    const response = await fetch('./accept', {
+    const response = await fetch(pro ? './redeem' : './accept', {
       method: 'POST', headers: {'Content-Type': 'application/json'}, redirect: 'error',
       body: JSON.stringify(submission), signal: AbortSignal.timeout(20000),
     });

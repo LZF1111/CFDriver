@@ -133,6 +133,14 @@ dialog::backdrop { background: #000e; }
 .evidence a { display: inline-block; color: var(--accent); margin: 14px 24px 0 0; }
 .back-to-case:hover, .evidence a:hover, .info a, .email:hover, noscript a { text-decoration: underline; text-underline-offset: 4px; }
 .info a, noscript a { color: var(--link); }
+#editions { color: #f5f5f7; background: #08090a; }
+.editions { display: grid; grid-template-columns: 34% 1fr; gap: 6%; }
+.editions p { margin-top: 16px; color: #c2c4c8; line-height: 1.85; }
+.edition-list { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; }
+.edition-list section { display: flex; flex-direction: column; }
+.edition-list h3 { font-size: 1.6rem; letter-spacing: -.03em; }
+.edition-list p { margin-bottom: 25px; }
+.edition-list .btn { margin-top: auto; }
 .connections { display: grid; grid-template-columns: 34% 1fr; gap: 6%; }
 .info details { border-bottom: 1px solid var(--rule); padding-block: 25px; }
 .info details:first-child { padding-top: 8px; }
@@ -151,6 +159,10 @@ dialog::backdrop { background: #000e; }
   .plume::before { content: ''; position: absolute; inset: 0; background: linear-gradient(270deg,#000,transparent 18%); }
 }
 @media (max-width: 1120px) {
+  nav { gap: 17px; }
+  .bar-inner { gap: 18px; }
+  .editions { grid-template-columns: 30% 1fr; gap: 5%; }
+  .edition-list { gap: 6%; }
   .wrap { width: 90%; }
   .intro { width: 53%; }
   .plume { width: 60%; }
@@ -187,7 +199,8 @@ dialog::backdrop { background: #000e; }
   .section-head { align-items: flex-start; flex-direction: column; margin-bottom: 24px; gap: 20px; }
   .explanation { display: flex; flex-direction: column; }
   .views { order: -1; margin: 0 0 14px; }
-  .process .chapter, .connections, .verification { display: block; }
+  .process .chapter, .connections, .verification, .editions { display: block; }
+  .edition-list { margin-top: 32px; }
   .scenario h2 br { display: none; }
   .solid-field { width: min(100%,560px); margin: 40px auto 0; }
   .verification { margin-top: 42px; padding-top: 36px; }
@@ -198,6 +211,9 @@ dialog::backdrop { background: #000e; }
   .footer-row span { width: 100%; }
 }
 @media (max-width: 700px) {
+  .edition-list { grid-template-columns: 1fr; gap: 26px; }
+  .edition-list section { padding-top: 24px; border-top: 1px solid #383b40; }
+  .edition-list p { margin: 9px 0 18px; }
   .steps { grid-template-columns: 1fr; gap: 26px; }
   .steps li { padding-left: 49px; }
   .steps svg { position: absolute; left: 0; top: 0; width: 30px; height: 30px; }

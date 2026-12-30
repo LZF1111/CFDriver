@@ -28,7 +28,7 @@ legend { font-weight: 600; }
 fieldset label { margin-right: 16px; }
 input { font: inherit; accent-color: var(--ink); }
 input[type=radio], input[type=checkbox] { margin: .28em 9px 0 0; width: 18px; height: 18px; flex-shrink: 0; vertical-align: text-top; cursor: pointer; }
-input[type=text] { display: block; margin-top: 6px; padding: 8px 12px; border: 1px solid #91a2bd; border-radius: 6px; width: 100%; color: var(--ink); }
+input[type=text], input[type=password] { display: block; margin-top: 6px; padding: 8px 12px; border: 1px solid #91a2bd; border-radius: 6px; width: 100%; color: var(--ink); }
 .text-field { display: block; margin: 16px 0 0; }
 .check { display: flex; padding-block: 10px; cursor: pointer; }
 .actions { margin-top: 20px; gap: 24px; }
@@ -42,6 +42,26 @@ dialog h2 { font-size: 1.45rem; padding-right: 32px; }
 #installer { margin-top: 20px; }
 #save, .help { display: block; margin-top: 18px; }
 .help { font-size: .9rem; }
+.pro { min-height: 100vh; color: white; background: #08090a; }
+.pro p { color: #c2c4c8; line-height: 1.85; margin-top: 14px; }
+.pro-overview, .redeem { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; }
+.pro-overview { padding-block: clamp(42px, 5vw, 82px); }
+.pro-overview h1 { font-size: clamp(2.3rem, 4.5vw, 4.3rem); line-height: 1.16; margin-bottom: 26px; }
+.pro-overview h1 span { display: inline-block; color: var(--accent); font-size: .48em; letter-spacing: -.02em; }
+.pro-overview img { border-radius: 14px; border: 1px solid #353639; }
+.redeem { border-block: 1px solid #383b40; padding-block: 36px; }
+.redeem h2 { font-size: 1.85rem; margin: 0; }
+.redeem-status input:disabled { background: #181a1c; border-color: #45494e; opacity: 1; cursor: not-allowed; }
+.redeem-status input::placeholder { color: #a4a9ac; }
+.redeem-status p { font-size: .9rem; }
+.redeem a, .to-standard { color: var(--accent); text-underline-offset: 4px; }
+.redeem a:hover, .to-standard:hover { text-decoration: underline; }
+.to-standard { display: inline-block; margin-block: 30px 56px; }
+@media (max-width: 780px) {
+  .pro-overview, .redeem { grid-template-columns: 1fr; gap: 24px; }
+  .pro-overview { padding-block: 34px; }
+  .pro-overview h1 { margin-bottom: 16px; }
+}
 @media (max-width: 540px) {
   .paper { margin-top: 18px; }
   .notice, aside { padding: 15px; }

@@ -21,7 +21,7 @@
     <div class="wrap bar-inner">
       <a class="brand" href="./index.html"><img width="39" height="39" src="media/ped.png" alt="">PED Studio</a>
       <nav aria-label="主导航" id="sections">
-        <a href="#agents">智能体工作流</a><a href="#cfdriver">CFDriver 仿真</a><a href="#gallery">实机界面</a><a href="#models">部署与模型</a><a href="#contact">联系我们</a>
+        <a href="#agents">智能体工作流</a><a href="#cfdriver">CFDriver 仿真</a><a href="#gallery">实机界面</a><a href="#models">部署与模型</a><a href="./pro.html">Pro 兑换</a><a href="#contact">联系我们</a>
       </nav>
       <a class="nav-trial" href="./trial.html">申请试用</a>
       <button type="button" class="icon-btn menu" aria-label="主导航" aria-expanded="false" aria-controls="sections"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -38,7 +38,7 @@
           <h1 id="name">说出目标，<br>让智能体分工执行。</h1>
           <p class="summary">PED Studio 是通用多智能体工作台。让 AI 并行调研、编程、分析数据、运行仿真，在对话里交付代码、图表和报告。</p>
           <div class="actions">
-            <a class="btn primary" href="./trial.html">申请试用 3.5.0</a>
+            <a class="btn primary" href="./trial.html">试用标准版 3.5.1</a>
             <a class="btn outline" href="#agents">看工作流示例<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
           </div>
         </div>
@@ -168,6 +168,26 @@
       <div class="viewer-body" tabindex="0"><img id="large-screen" alt=""></div>
     </dialog>
 
+    <section id="editions" aria-labelledby="editions-title">
+      <div class="wrap chapter editions">
+        <div>
+          <h2 id="editions-title">选择你的工作台</h2>
+          <p>两个版本均支持 Windows 10 / 11 x64，可在同一台电脑上独立安装。首次联网可直接使用 AIcode 的 Big Pickle，也可以配置 Fflux。</p>
+        </div>
+        <div class="edition-list">
+          <section aria-labelledby="standard-title">
+            <h3 id="standard-title">PED Studio 3.5.1</h3>
+            <p>标准版包含多智能体协作、CFDriver、离线三维查看器和参数研究。你可以与智能体接力编辑图层，随时恢复先前的视图。</p>
+            <a class="btn primary" href="./trial.html">标准版试用</a>
+          </section>
+          <section aria-labelledby="pro-title">
+            <h3 id="pro-title">PED Studio Pro 0.1.0</h3>
+            <p>在标准版基础上增加 Reactor Genesis 反应器设计与微信模块。受邀用户可通过独立入口查看专业版说明和兑换条件。</p>
+            <a class="btn outline" href="./pro.html">Pro 兑换入口</a>
+          </section>
+        </div>
+      </div>
+    </section>
     <section class="wrap chapter connections" id="models" aria-labelledby="models-title">
       <h2 id="models-title">部署与模型接入</h2>
       <div class="info">
@@ -175,19 +195,20 @@
         <p>从整理项目文件、查询网页、编写和测试程序，到批量分析实验数据、生成图表和报告，都可以在同一项目里完成。智能体按授权使用工具，你可以在关键步骤确认方案，或设定预算让作业自动推进。</p>
         </details>
         <details><summary>可以用现有的电脑和内网集群吗？</summary>
-        <p>PED Studio 3.5.0 支持 Windows 10 / 11 x64，内置 VTK，可离线打开三维示例。接入授权的内网服务器或集群后，原始算例可留在服务端，工作台按需提取图层、截面和统计值。提交求解需要相应的计算环境和作业权限。</p>
+        <p>两个版本都内置 VTK，可离线打开三维示例。接入授权的内网服务器或集群后，原始算例可留在服务端，工作台按需提取图层、截面和统计值。提交求解需要相应的计算环境和作业权限。</p>
         </details>
-        <details><summary>3.5.0 可以怎样和智能体一起做仿真分析？</summary>
+        <details><summary>怎样和智能体一起做仿真分析？</summary>
         <p>先在工作台上调整视角、切面和色标，再把视图交给智能体添加流线或矢量。载入新版本后可以继续手动调整，也可以恢复先前的图层。做参数研究时，导入已完成的试验数据，设定目标和约束，让智能体推荐下一组待复算的参数。</p>
         <p>支持读取部分 Fluent、CONVERGE 与 OpenFOAM 结果。具体取决于文件格式、字段和版本。推荐值需要用求解器或实验验证，商业求解器的自动运行需要另行适配。</p>
         </details>
         <details><summary>可以使用哪些模型 API？</summary>
-        <p>3.5.0 试用版的在线智能体仅通过 Fflux 接入，使用兼容 Responses API 的接口，支持文本和图片输入、文本输出及工具调用。安装包不含 API 密钥或额度。已有授权的用户可自行配置 Fflux 凭据，也可<a href="mailto:lizifeng@ipe.ac.cn">联系我们咨询接入</a>。</p>
-        <p>DeepSeek、Kimi、GLM、GPT 等模型的其他接入方案需另行确认部署版本、接口支持、账号授权与地区政策。试用版不提供这些厂商的独立直连接口。模型和算力费用另计。</p>
+        <p><strong>AIcode</strong> 提供 5 个免填密钥的联网模型选项，包括 Big Pickle、DeepSeek、MiMo 和 Nemotron 系列。新用户默认使用 Big Pickle，可用性和免费额度由服务商决定。</p>
+        <p><strong>Fflux</strong> 使用兼容 Responses API 的接口，模型目录列出 17 个 GPT 系列选项。通过设置配置自己的 Fflux 凭据并重启后可选择已授权的模型。安装包不含用户密钥或付费额度。</p>
+        <p>可<a href="mailto:lizifeng@ipe.ac.cn">联系我们咨询接入</a>。DeepSeek、Kimi、GLM、GPT 等模型的独立接口需另行确认部署版本、账号授权与地区政策。模型和算力费用另计。</p>
         <p>本机查看结果无需在线模型。使用在线智能体时，所选对话、文件内容、工具输出和分析结果可能发送到模型服务。请先确认数据范围和单位的授权要求，勿通过邮件发送密钥。</p>
         </details>
         <details><summary>如何申请试用？试用包含后续版本吗？</summary>
-        <p>3.5.0 暂未开放下载，可通过邮件咨询试用。本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估。后续版本更新不免费提供。开放后需先签署<a href="./trial.html">《PED Studio 软件试用协议》</a>，再领取下载链接。</p>
+        <p>本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估。后续版本更新不免费提供。请在<a href="./trial.html">标准版试用页</a>查看试用协议和开放状态；专业版使用独立的<a href="./pro.html">兑换入口</a>。下载前须签署相应协议。</p>
         </details>
       </div>
     </section>

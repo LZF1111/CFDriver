@@ -6,7 +6,7 @@
 
 PED Studio 是一款通用多智能体工作台。你可以让多个智能体并行调研、编写和测试程序、分析数据、运行工程仿真，最后在同一会话里查看文件、图表和报告。
 
-[查看产品与实机界面](https://lzf1111.github.io/CFDriver/) · [申请试用与阅读协议](https://lzf1111.github.io/CFDriver/trial.html) · [联系与反馈](mailto:lizifeng@ipe.ac.cn)
+[查看产品与实机界面](https://lzf1111.github.io/CFDriver/) · [标准版试用](https://lzf1111.github.io/CFDriver/trial.html) · [Pro 兑换](https://lzf1111.github.io/CFDriver/pro.html) · [联系与反馈](mailto:lizifeng@ipe.ac.cn)
 
 ![PED Studio 多相流可视化](./docs/media/column-hero.webp)
 
@@ -44,13 +44,15 @@ CFDriver 在求解前核对网格、单位和边界条件，在授权预算内�
 
 </details>
 
-## 试用 PED Studio 3.5.0
+## 标准版与 Pro
 
-Windows 10 / 11 x64。内置 VTK，可离线查看三维结果。支持人工与智能体接力编辑图层、恢复视图版本，并根据已完成的试验推荐下一组复算参数。提交求解需要授权的计算环境。
+**标准版 3.5.1** 支持 Windows 10 / 11 x64，内置 CFDriver 和 VTK，可离线查看三维结果。支持人工与智能体接力编辑图层、恢复视图版本，并根据已完成的试验推荐下一组复算参数。提交求解需要授权的计算环境。
 
-本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估，后续版本更新不免费提供。当前可通过邮件咨询，在线签署和下载暂未开放。开放后需先签署协议，再领取个人下载链接。请勿转发安装包。
+**PED Studio Pro 0.1.0** 增加 Reactor Genesis 反应器设计及微信模块。可与标准版独立安装，受邀用户通过 [Pro 兑换入口](https://lzf1111.github.io/CFDriver/pro.html) 查看开放状态。
 
-在线智能体仅通过 Fflux 接入，使用兼容 Responses API 的接口。用户可自行配置 Fflux 凭据，安装包不含密钥和模型额度。DeepSeek、Kimi、GLM、GPT 等其他接入方案需另行确认部署版本和地区政策，模型与算力费用另计。
+两版均接入 AIcode 和 Fflux。首次联网可直接使用 Big Pickle，AIcode 提供 5 个免填密钥的模型选项。配置合法的 Fflux 凭据并重启后，可选择获授权的 GPT 系列模型。安装包不含用户密钥或付费额度。DeepSeek、Kimi、GLM、GPT 等独立接口接入方案须另行确认，具体可用范围取决于地区政策与服务商授权。
+
+本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估。后续版本更新不免费提供。下载前须签署协议，Pro 还需验证兑换码。请勿转发安装包或兑换码。
 
 欢迎反馈意见或咨询部署：[lizifeng@ipe.ac.cn](mailto:lizifeng@ipe.ac.cn)。
 
