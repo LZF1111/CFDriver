@@ -16,6 +16,7 @@ const headerSize = 32;
 const packedSize = headerSize + size + blocks * tagSize;
 const firstPart = headerSize + blockSize + tagSize;
 const partSize = 4 * (blockSize + tagSize);
+const onlinePartTimeoutMs = 600_000;
 let running = false;
 
 function message(text, error = false) {
@@ -47,7 +48,12 @@ async function readPart(index, file) {
   const length = Math.min(index === 0 ? firstPart : partSize, packedSize - offset);
   if (file) return new Uint8Array(await file.slice(offset, offset + length).arrayBuffer());
   const url = `./pro-0dfecceb/${String(index).padStart(2, '0')}.bin`;
-  const response = await fetch(url, {credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(180000)});
+  let response;
+  try {
+    response = await fetch(url, {credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(onlinePartTimeoutMs)});
+  } catch (error) {
+    throw Error(error.name === 'TimeoutError' ? 'transfer-timeout' : 'transfer');
+  }
   if (!response.ok) throw Error('transfer');
   const bytes = new Uint8Array(await response.arrayBuffer());
   if (bytes.length !== length) throw Error('transfer');
@@ -146,6 +152,7 @@ form.addEventListener('submit', async event => {
       code: '兑换码不正确或加密文件已损坏。请核对大小写后重新输入。',
       corrupt: '文件完整性校验失败，请重新获取加密包。',
       file: '请选择完整的 Pro 0.1.0 加密文件，扩展名为 .ped。',
+      'transfer-timeout': 'GitHub 分片响应超时。请重试，或先下载完整 .ped 文件后使用本地文件方式。',
     };
     message(errors[error.message] ?? '无法完成下载。请检查网络或可用内存，也可以用下方的本地文件方式重试。', true);
     if (error.message !== 'code') fallback.open = true;
