@@ -57,6 +57,12 @@ nav a:hover, .footer-row a:hover { color: white; }
 .workflow { padding-top: clamp(56px, 5.3vw, 82px); }
 .workflow .section-head { margin-bottom: 20px; }
 .workflow h2 { font-size: clamp(1.85rem, 3.2vw, 3rem); }
+.creative-scope { display: grid; grid-template-columns: 47% minmax(0,1fr); gap: 8%; align-items: center; margin-top: 34px; padding: 28px 0; border-block: 1px solid var(--rule); }
+.scope-label { color: #58752d; font-size: .74rem; letter-spacing: .08em; font-weight: 650; }
+.creative-scope h3 { margin-top: 8px; font-size: clamp(1.4rem, 2.2vw, 2rem); letter-spacing: -.035em; }
+.creative-scope p:not(.scope-label) { margin-top: 10px; color: var(--sub); line-height: 1.85; }
+.creative-scope ul { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px 12px; list-style: none; padding: 0; }
+.creative-scope li { padding: 12px 14px; background: var(--wash); border-radius: 8px; color: #365b10; font-weight: 550; }
 .dispatch { display: grid; grid-template-columns: 37% minmax(0,1fr); gap: 6%; align-items: center; margin-top: 40px; }
 .dispatch-info h3, .task-picker h3 { font-size: clamp(1.26rem, 1.8vw, 1.65rem); letter-spacing: -.03em; }
 .dispatch-info p, .model-example p { margin: 14px 0 0; color: var(--sub); line-height: 1.85; }
@@ -202,6 +208,7 @@ dialog::backdrop { background: #000e; }
   .intro .actions { justify-content: center; }
   .hero-screen { margin: 36px auto 0; width: min(100%,660px); }
   .dispatch { grid-template-columns: 1fr; gap: 24px; margin-top: 24px; }
+  .creative-scope { grid-template-columns: 1fr; gap: 22px; }
   .dispatch .screenshot { width: min(100%,660px); margin: auto; }
   .task-picker { margin-top: 34px; padding-top: 30px; }
   .walkthrough blockquote { padding-block: 22px 10px; }
