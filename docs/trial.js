@@ -19,6 +19,7 @@ function update() {
 
 form.reset();
 update();
+form.addEventListener('input', update);
 form.addEventListener('change', update);
 window.addEventListener('pageshow', update);
 print.hidden = false;
