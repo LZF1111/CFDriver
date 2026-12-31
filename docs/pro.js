@@ -109,6 +109,7 @@ form.addEventListener('input', () => {
   message('');
   update();
 });
+form.addEventListener('change', update);
 window.addEventListener('pagehide', () => {
   input.value = '';
   clearDownload();
