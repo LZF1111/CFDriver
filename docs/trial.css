@@ -75,6 +75,9 @@ dialog h2 { font-size: 1.45rem; padding-right: 32px; }
 @media print {
   .topbar, .print, form, dialog, noscript { display: none !important; }
   .trial, article { background: white; }
+  .pro, .pro p, .pro a, .pro-overview h1 span { color: black; }
+  .redeem-status input:disabled { background: white; }
+  .redeem-status input::placeholder { color: #444; }
   .paper { margin: 0; width: 100%; }
   article { padding: 0; border: 0; }
   h2 { break-after: avoid-page; }
