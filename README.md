@@ -6,15 +6,19 @@
 
 PED Studio 是一款通用多智能体工作台。你可以让多个智能体并行调研、编写和测试程序、分析数据、运行工程仿真，最后在同一会话里查看文件、图表和报告。
 
-[查看产品与实机界面](https://lzf1111.github.io/CFDriver/) · [标准版试用](https://lzf1111.github.io/CFDriver/trial.html) · [Pro 兑换](https://lzf1111.github.io/CFDriver/pro.html) · [联系与反馈](mailto:lizifeng@ipe.ac.cn)
+[查看产品与实机界面](https://lzf1111.github.io/CFDriver/) · [标准版下载](https://lzf1111.github.io/CFDriver/trial.html) · [Pro 兑换下载](https://lzf1111.github.io/CFDriver/pro.html) · [联系与反馈](mailto:lizifeng@ipe.ac.cn)
 
-![PED Studio 多相流可视化](./docs/media/column-hero.webp)
+![PED Studio 桌面端的三维结果、图层版本和智能体会话](./docs/media/workspace.webp)
 
 ## 一次提出目标，多个智能体协作
 
 > 这批实验里，哪几组数据值得重测？
 
 你只需和主智能体沟通。它先确认重复实验和偏差判据，再让子智能体分别整理数据、核对仪器日志，按样品编号交叉检查。交付的重测清单附有原始记录、对比图和复算脚本。
+
+在桌面端按 `Ctrl + P` 搜索并行运行，可以选择多个模型，再指定一个模型汇总结果。图中选用 Big Pickle、DeepSeek 和 MiMo。GPT 调度多个 Gemini 的方案需要额外的接口与调度配置，当前试用包没有内置 Gemini。
+
+![三路并行运行及自动融合设置](./docs/media/parallel.webp)
 
 ## CFDriver 把模糊需求变成可核验的仿真方案
 
@@ -32,6 +36,8 @@ CFDriver 在求解前核对网格、单位和边界条件，在授权预算内�
 <details>
 <summary>查看鼓泡塔、喷雾工作台、搅拌槽和圆柱绕流</summary>
 
+![CFDriver 读取 35 秒的液相速度场 U.water 并积分得到 82 条流线](./docs/media/column-water.webp)
+
 ![从气液鼓泡塔中截面观察气泡羽流](./docs/media/bubble.webp)
 
 ![CONVERGE 喷雾颗粒结果与智能体会话并排显示](./docs/media/spray.webp)
@@ -48,11 +54,11 @@ CFDriver 在求解前核对网格、单位和边界条件，在授权预算内�
 
 **标准版 3.5.1** 支持 Windows 10 / 11 x64，内置 CFDriver 和 VTK，可离线查看三维结果。支持人工与智能体接力编辑图层、恢复视图版本，并根据已完成的试验推荐下一组复算参数。提交求解需要授权的计算环境。
 
-**PED Studio Pro 0.1.0** 增加 Reactor Genesis 反应器设计及微信模块。可与标准版独立安装，受邀用户通过 [Pro 兑换入口](https://lzf1111.github.io/CFDriver/pro.html) 查看开放状态。
+**PED Studio Pro 0.1.0** 增加 Reactor Genesis 反应器设计及微信模块。可与标准版独立安装，受邀用户通过 [Pro 兑换入口](https://lzf1111.github.io/CFDriver/pro.html) 确认协议并在本机解密安装包。
 
 两版均接入 AIcode 和 Fflux。首次联网可直接使用 Big Pickle，AIcode 提供 5 个免填密钥的模型选项。配置合法的 Fflux 凭据并重启后，可选择获授权的 GPT 系列模型。安装包不含用户密钥或付费额度。DeepSeek、Kimi、GLM、GPT 等独立接口接入方案须另行确认，具体可用范围取决于地区政策与服务商授权。
 
-本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估。后续版本更新不免费提供。下载前须签署协议，Pro 还需验证兑换码。请勿转发安装包或兑换码。
+本期试用截至北京时间 2027 年 2 月 28 日，仅供中国大陆境内网络下的内部评估。后续版本更新不免费提供。请先确认试用协议。标准版通过 GitHub Releases 下载，Pro 兑换码只在本机使用。请勿转发安装包或兑换码。
 
 欢迎反馈意见或咨询部署：[lizifeng@ipe.ac.cn](mailto:lizifeng@ipe.ac.cn)。
 

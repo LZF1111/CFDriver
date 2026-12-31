@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090a">
   <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <title>PED Studio Pro 0.1.0 | 受邀试用与兑换</title>
   <link rel="icon" type="image/png" sizes="32x32" href="media/ped-32.png">
   <link rel="apple-touch-icon" href="media/ped.png">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="trial.css">
+  <link rel="stylesheet" href="site.css?v=351">
+  <link rel="stylesheet" href="trial.css?v=351">
+  <script defer src="pro.js?v=351"></script>
 </head>
 <body class="trial pro">
   <header class="topbar">
@@ -29,13 +31,35 @@
     </section>
     <section class="redeem" aria-labelledby="redeem-title">
       <div>
-        <h2 id="redeem-title">Pro 兑换</h2>
-        <p>当前仅开放版本介绍。开放兑换后，每位受邀用户须单独签署试用协议、填写兑换码，领取限当前浏览器使用的下载链接。链接有效期为 10 分钟，可使用一次。</p>
+        <h2 id="redeem-title">兑换专业版</h2>
+        <p>Windows 10 / 11 x64 · 376.8 MB · 未签名</p>
+        <p>兑换码只在当前浏览器解密安装包。请在电脑上使用新版 Edge 或 Chrome，完成前保持本页打开。</p>
+        <p>许可方：中国科学院过程工程研究所。仅限中国大陆境内网络内部评估，试用截至北京时间 2027 年 2 月 28 日。版本更新不免费提供。</p>
+        <p>请核对自动执行和数据发送范围。工程结果须独立复核，使用微信模块前请确认已取得相关授权。</p>
       </div>
-      <div class="redeem-status">
+      <form id="redeem" class="redeem-status" autocomplete="off">
         <label for="pro-code">专业版兑换码</label>
-        <input id="pro-code" type="password" autocomplete="off" disabled placeholder="兑换暂未开放">
+        <input id="pro-code" type="password" required maxlength="128" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="输入兑换码，区分大小写">
+        <label class="check"><input id="scope" type="checkbox" required><span>我确认仅在中国大陆境内网络试用，了解更新费用、数据处理和工程复核要求。</span></label>
+        <label class="check"><input id="agree" type="checkbox" required><span>我有权确认，已阅读并同意<a href="./trial.html#contract" target="_blank" rel="noopener noreferrer">《PED Studio 软件试用协议》</a>中适用专业版的全部条款。</span></label>
+        <button class="btn primary" type="submit" disabled>同意并兑换下载</button>
+        <noscript>请启用 JavaScript，才能在本机解密。</noscript>
+        <progress id="progress" hidden max="90" value="0" aria-label="解密进度"></progress>
+        <p id="status" role="status" aria-live="polite"></p>
+        <a id="save-pro" class="btn primary" hidden download="PED-Studio-Pro-0.1.0-win-x64.exe">保存 Pro 安装包</a>
+        <details id="fallback" hidden>
+          <summary>网络慢，或已下载加密包？</summary>
+          <p><a href="https://github.com/LZF1111/CFDriver/releases/download/ped-studio-pro-v0.1.0-locked/PED-Studio-Pro-0.1.0-win-x64.ped" target="_blank" rel="noopener noreferrer">从 GitHub 下载加密包</a>，选择该文件后再输入兑换码。文件不会上传。收起此栏可清除文件选择，改用在线下载。</p>
+          <label>本地加密文件<input id="local-file" type="file" accept=".ped"></label>
+        </details>
         <p>如需咨询，请联系 <a href="mailto:lizifeng@ipe.ac.cn?subject=PED%20Studio%20Pro">lizifeng@ipe.ac.cn</a>。请勿通过邮件发送兑换码。</p>
+      </form>
+    </section>
+    <section class="pro-tools" aria-labelledby="wechat-title">
+      <img src="media/wechat.webp" width="941" height="590" loading="lazy" alt="PED Studio Pro 微信面板的未连接状态、会话搜索和文件入口。">
+      <div>
+        <h2 id="wechat-title">在工作台里管理微信会话</h2>
+        <p>连接自己的 Windows 微信客户端后，按联系人管理会话与草稿。请在发送前核对收件人、附件和授权范围。图中为未连接时的操作界面。</p>
       </div>
     </section>
     <a class="to-standard" href="./trial.html">查看 PED Studio 3.5.1 标准版试用协议</a>

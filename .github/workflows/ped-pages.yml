@@ -1,0 +1,45 @@
+name: PED Studio Pages
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', '.github/workflows/ped-pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: ped-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: docs
+      - name: Verify and split the public encrypted Pro release for same-origin browser downloads
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --proto-redir '=https' -fLsS --retry 3 --max-time 480 \
+            https://github.com/LZF1111/CFDriver/releases/download/ped-studio-pro-v0.1.0-locked/PED-Studio-Pro-0.1.0-win-x64.ped -o pro.ped
+          echo '0dfeccebe6082e287f9b0a668b71e7b5e852d3b38de4df0739eb0d0777927221  pro.ped' | sha256sum -c -
+          dest="$GITHUB_WORKSPACE/docs/pro-0dfecceb"
+          mkdir "$dest"
+          head -c 4194352 pro.ped > "$dest/00.bin"
+          tail -c +4194353 pro.ped | split -b 16777280 -d --numeric-suffixes=1 --additional-suffix=.bin - "$dest/"
+          test "$(cat "$dest"/*.bin | sha256sum | cut -d' ' -f1)" = '0dfeccebe6082e287f9b0a668b71e7b5e852d3b38de4df0739eb0d0777927221'
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

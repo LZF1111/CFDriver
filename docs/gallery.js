@@ -57,23 +57,28 @@ const goals = {
 
 const scenes = {
   bed: {
+    title: '同一座流化床，三种负荷',
+    description: '从左到右依次是低负荷、额定负荷和超负荷。三组采用相同的 60 × 200 网格和色标。暖色区域的固相体积分数更高。',
+    alt: 'CFDriver 中三种负荷下的固相体积分数云图与共用色标。',
+  },
+  'column-water': {
     title: find('#scene-title').textContent,
     description: find('#scene-text').textContent,
     alt: find('#screen').alt,
   },
   bubble: {
     title: '气泡羽流向哪一侧偏移？',
-    description: '在空气与水的两相算例中，沿塔体中面查看第 35 秒的气相体积分数。移动剖面，核对气体在不同高度和深度的分布。',
+    description: '第 35 秒，Z = 75 mm 中截面上的气相体积分数 alpha.air 平均为 7.94%。为看清羽流，色标上限设为 0.16，超过上限的区域显示为同一颜色。',
     alt: 'PED Studio 中的气液鼓泡塔，Z 为 75 毫米的中截面显示气相体积分数。',
   },
-  'column-water': {
-    title: '沿流线观察液相循环',
-    description: '这幅图由鼓泡塔第 35 秒的液相速度场绘制。沿绿色流线观察整体上升的水流，再看蓝色流线经过哪些回流区域。',
-    alt: '鼓泡塔液相速度场的局部可视化，绿色和蓝色分别表示整体上行和下行的流线。',
+  genesis: {
+    title: 'Pro 中的反应器设计',
+    description: '这是 Reactor Genesis 的 50 L 冷水搅拌釜示例。剖开三维几何，逐层检查挡板、叶轮和搅拌轴，再导出 CAD 文件。几何检查与实际混合效果需要分别验证。',
+    alt: 'PED Studio Pro 0.1.0 中的搅拌釜设计参数和三维剖切视图。',
   },
   spray: {
     title: '在对话旁查看喷雾颗粒',
-    description: '在 CFDriver 中打开 CONVERGE 喷雾结果，选择颗粒数据块，按液滴半径着色。在项目会话中，可将当前图层交给智能体继续分析。',
+    description: '打开 CONVERGE 喷雾样例中的 Parcels 数据块，读取 185,732 条颗粒记录。预览中的抽样点按液滴半径着色。',
     alt: 'PED Studio 桌面工作台，左侧为喷雾颗粒三维图层和半径色标，右侧为智能体会话。',
   },
   tank: {
@@ -83,24 +88,30 @@ const scenes = {
   },
   mesh: {
     title: '沿搅拌轴检查网格',
-    description: '移动剖切平面，查看轴心和近壁区域的网格分布。左侧面板同时显示网格质量和边界统计。',
+    description: '在与流线相同的算例里，移动垂直于搅拌轴的剖切平面，查看轴心与近壁网格。左侧面板显示网格质量和单元数量。',
     alt: 'CFDriver 网格与几何面板上的环形 O-Grid 剖面和网格质量检查结果',
   },
   histogram: {
     title: '量化不同流速的体积占比',
-    description: '选中速度场，查看全场体积加权直方图。每根柱子对应一个速度区间，可导出 CSV 继续分析。',
+    description: '在第 300 步，对 89,604 个单元按体积加权，平均流速为 0.35944 m/s。直方图展示每个流速区间所占的体积比例。',
     alt: '三维速度流线下方展开的体积加权速度分布直方图',
   },
   cylinder: {
     title: '圆柱下游的卡门涡街',
-    description: '把二维格子玻尔兹曼法计算的演示流场导入 CFDriver，沿 Z 轴查看无量纲涡量。红蓝两色显示尾流中交替排列的正负涡。',
+    description: '用二维格子玻尔兹曼法计算雷诺数为 100 的圆柱绕流，再把结果导入 CFDriver。红蓝两色标出正负涡量，色标范围为 −1.8 至 1.8。',
     alt: 'PED Studio 读取圆柱绕流 VTK 数据，显示涡量场和对称色标',
   },
   report: {
     title: '从工况追溯到计算结论',
-    description: '在这次搅拌槽联合演示中，智能体汇总了设计输入、网格检查和求解结果。图中轴功率来自 CFD 扭矩计算，工程采用前仍需独立复核。',
+    description: '搅拌槽演示会话节选。由第 300 步的模拟扭矩 1.4834 N·m 和转速 240 rpm 算得轴功率 37.28 W。图中“CFD 实测”指求解器输出，未做台架实测。',
     alt: '搅拌槽算例的智能体对话节选，含槽径、转速、轴功率及各项校核记录',
   },
+};
+
+const demos = {
+  parallel: [find('#demo-note').textContent, find('#demo-screen').alt],
+  fusion: ['打开运行设置，选择自动融合和负责汇总的模型。也可以关闭融合，自己比较每次运行的回答。', '运行设置中启用自动融合，并选用 Big Pickle 汇总结果。'],
+  models: ['在会话中切换 AIcode 或已授权的 Fflux。模型选择器会列出可用选项、上下文和输入类型。', '桌面模型选择器展示 AIcode、Fflux 和可用模型列表。'],
 };
 
 function markChoice(attribute, key) {
@@ -114,6 +125,18 @@ for (const button of document.querySelectorAll('[data-task]')) {
     const key = button.dataset.task;
     markChoice('task', key);
     for (const [field, text] of Object.entries(tasks[key])) find(`#task-${field}`).textContent = text;
+  });
+}
+
+for (const button of document.querySelectorAll('[data-demo]')) {
+  button.addEventListener('click', () => {
+    const key = button.dataset.demo;
+    markChoice('demo', key);
+    const image = find('#demo-screen');
+    image.src = `media/${key}.webp`;
+    image.alt = demos[key][1];
+    image.closest('button').dataset.zoomTitle = button.textContent;
+    find('#demo-note').textContent = demos[key][0];
   });
 }
 
@@ -141,11 +164,12 @@ const screenshot = find('#screen');
 function showScene(key) {
   const scene = scenes[key];
   const views = find(`[data-view="${key}"]`)?.closest('.views');
-  for (const group of document.querySelectorAll('.views')) group.hidden = group !== views;
+  for (const group of document.querySelectorAll('#gallery .views')) group.hidden = group !== views;
   markChoice('case', views?.querySelector('button').dataset.view ?? key);
   if (views) markChoice('view', key);
-  screenshot.src = `media/${key}.webp`;
+  screenshot.src = `media/${key}.webp?v=351`;
   screenshot.alt = scene.alt;
+  find('#enlarge').dataset.zoomTitle = scene.title;
   find('#scene-title').textContent = scene.title;
   find('#scene-text').textContent = scene.description;
 }
@@ -163,13 +187,16 @@ function setZoom(active) {
   zoom.textContent = active ? '适应窗口' : '原图大小';
   viewer.scrollTo((viewer.scrollWidth - viewer.clientWidth) / 2, (viewer.scrollHeight - viewer.clientHeight) / 2);
 }
-find('#enlarge').addEventListener('click', () => {
-  find('#image-title').textContent = find('#scene-title').textContent;
-  find('#large-screen').src = screenshot.src;
-  find('#large-screen').alt = screenshot.alt;
-  lightbox.showModal();
-  setZoom(false);
-});
+for (const button of document.querySelectorAll('[data-zoom-title]')) {
+  button.addEventListener('click', () => {
+    const image = button.querySelector('img');
+    find('#image-title').textContent = button.dataset.zoomTitle;
+    find('#large-screen').src = image.src;
+    find('#large-screen').alt = image.alt;
+    lightbox.showModal();
+    setZoom(false);
+  });
+}
 zoom.addEventListener('click', () => setZoom(!viewer.classList.contains('actual-size')));
 find('.close').addEventListener('click', () => lightbox.close());
 lightbox.addEventListener('click', (event) => {

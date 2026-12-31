@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#000000">
   <meta name="robots" content="noindex">
   <meta name="referrer" content="no-referrer">
-  <meta name="ped-offer" content="preview">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>软件试用协议与下载 | PED Studio | Process Engineering Driver Studio</title>
   <link rel="icon" type="image/png" sizes="32x32" href="media/ped-32.png">
   <link rel="apple-touch-icon" href="media/ped.png">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="trial.css">
-  <script defer src="trial.js"></script>
+  <link rel="stylesheet" href="site.css?v=351">
+  <link rel="stylesheet" href="trial.css?v=351">
+  <script defer src="trial.js?v=351"></script>
 </head>
 <body class="trial">
   <header class="topbar">
@@ -22,41 +22,44 @@
     </div>
   </header>
   <main class="paper">
-    <div id="preview" class="notice"><strong>申请试用 PED Studio 3.5.1</strong><p>在线签署和下载暂未开放。请发邮件至 <a href="mailto:lizifeng@ipe.ac.cn?subject=PED%20Studio%203.5.1">lizifeng@ipe.ac.cn</a> 咨询试用，或前往 <a href="./pro.html">Pro 兑换页</a>。此页不收集签署信息。请勿发送密钥、兑换码或未脱敏的项目文件。</p></div>
+    <div class="download-heading">
+      <div><h1>下载 PED Studio 3.5.1</h1><p>Windows 10 / 11 x64 · 298.8 MB · 无需登录 GitHub</p></div>
+      <a href="./pro.html">有兑换码？前往 Pro</a>
+    </div>
     <article id="contract">
       <div class="title-row">
-        <h1>PED Studio 软件试用协议</h1>
+        <h2>PED Studio 软件试用协议</h2>
         <button type="button" class="print" id="print" hidden>打印或保存 PDF</button>
       </div>
-      <p class="revision"><span lang="en">Process Engineering Driver Studio</span><br>协议版本 <span id="revision">1.1</span>　适用平台 Windows 10 / 11 x64</p>
+      <p class="revision"><span lang="en">Process Engineering Driver Studio</span><br>协议版本 <span id="revision">1.2</span>　适用平台 Windows 10 / 11 x64</p>
       <dl class="offer">
-        <div><dt>许可方</dt><dd id="licensor">正式签署前公布</dd></div>
-        <div><dt>试用版本</dt><dd id="release">PED Studio 3.5.1</dd></div>
-        <div><dt>试用期限</dt><dd id="period">自签署生效起至 2027 年 2 月 28 日 23:59:59（北京时间）</dd></div>
+        <div><dt>许可方</dt><dd>中国科学院过程工程研究所</dd></div>
+        <div><dt>适用版本</dt><dd>PED Studio 3.5.1、PED Studio Pro 0.1.0，按实际取得的版本授权</dd></div>
+        <div><dt>试用期限</dt><dd>自确认本协议起至 2027 年 2 月 28 日 23:59:59（北京时间）</dd></div>
       </dl>
       <aside aria-labelledby="important">
-        <h2 id="important">签署前请特别留意</h2>
+        <h2 id="important">确认前请特别留意</h2>
         <ul>
           <li><strong>仅限中国大陆境内网络。</strong>下载、安装、使用及远程操作均限于中国大陆境内，不含香港特别行政区、澳门特别行政区和台湾地区。不得以代理或中转方式绕过限制。</li>
           <li><strong>仅供内部评估。</strong>不得转发安装包、转售或用于对外提供服务。试用不含免费版本更新，模型 API 和计算资源可能另行收费。</li>
           <li><strong>工程结果须复核。</strong>智能体可能生成错误配置或结论。不得仅凭本软件输出进行设备选型、生产控制、安全决策或工程签审。</li>
         </ul>
-        <p>对限制、费用、数据处理或责任条款有疑问，请在签署前联系 <a href="mailto:lizifeng@ipe.ac.cn">lizifeng@ipe.ac.cn</a> 要求说明。不同意可直接退出。</p>
+        <p>对限制、费用、数据处理或责任条款有疑问，请在确认前联系 <a href="mailto:lizifeng@ipe.ac.cn">lizifeng@ipe.ac.cn</a> 要求说明。不同意可直接退出。</p>
       </aside>
       <h2>一、当事人与试用许可</h2>
-      <p>本协议由页面列明的许可方与签署人本人或其依法代表的单位订立。以个人名义签署应具备相应民事行为能力；以单位名义签署须取得授权，填写单位全称和经办人姓名。请核实填写的信息真实、准确。</p>
+      <p>本协议由页面列明的许可方与你本人或你依法代表的单位订立。个人须具备相应民事行为能力；代表单位确认时须已取得该单位的授权。</p>
       <p>在列明的期限内，许可方授予试用方有限、非独占、不可转让、不可再许可的使用权，仅可在自行管理的设备上为本人或本单位内部技术评估而安装和使用所列试用版本。单位应将使用范围限于参与评估且已知悉本协议的人员。试用不授予生产部署、商业交付、代算或面向第三方运营的权利。另有书面许可的，以其约定为准。</p>
       <h2>二、地域与网络限制</h2>
-      <p><strong>试用人员、运行设备、远程访问端、参与计算的服务器和使用的网络接入点均须位于中国大陆境内。</strong>不得将本试用软件、下载凭证或相关服务提供给上述范围以外的人员或设备。不得利用隧道、远程桌面、代理或其他技术规避地域或权限控制。网络归属识别可能存在误差，通过下载校验不扩大许可范围。</p>
+      <p><strong>试用人员、运行设备、远程访问端、参与计算的服务器和使用的网络接入点均须位于中国大陆境内。</strong>不得将本试用软件、兑换码或相关服务提供给上述范围以外的人员或设备。不得利用隧道、远程桌面、代理或其他技术规避地域或权限控制。公开下载渠道不检查 IP 归属，能访问文件不代表取得超出上述范围的许可。</p>
       <h2>三、更新、服务与费用</h2>
       <p><strong>本次试用只针对所列版本，后续版本更新不免费提供。</strong>获取新版、延长授权、商业使用、定制开发、部署与技术支持需另行约定范围和费用。试用期届满不自动续费。法律规定必须提供的修复、安全保障及其他法定义务不受影响。</p>
       <p>本试用版通过 AIcode 和 Fflux 接入在线模型。AIcode 默认模型 Big Pickle 需要联网，可免填密钥使用；免费模型的供应、额度和限制由服务商决定。试用方可自行配置合法取得的 Fflux 凭据或联系许可方咨询接入。DeepSeek、Kimi、GLM、GPT 等其他接口的直连方案须另行确认。可用范围以交付配置、服务商地区政策及适用法律为准。不得绕过服务商的地域或账号限制。</p>
-      <p><strong>软件试用不附带付费模型额度或算力。</strong>使用自有账号或集群的费用按与相应服务商的约定承担。由许可方提供的收费服务须另行确认价格、额度及结算方式；签署本协议本身不产生付费订单。</p>
+      <p><strong>软件试用不附带付费模型额度或算力。</strong>使用自有账号或集群的费用按与相应服务商的约定承担。由许可方提供的收费服务须另行确认价格、额度及结算方式；确认本协议本身不产生付费订单。</p>
       <h2>四、知识产权与保密</h2>
       <p>软件中的专有代码、界面、标识和配套资料的权利归各自权利人。除法律另有规定或已获明确授权外，不得复制传播、出租出借、出售、拆分封装、移除权利标识、规避授权校验，或以反编译等手段获取专有源代码。<strong>开源及第三方组件依其各自许可使用，本协议不限制相应许可或法律已授予的权利。</strong></p>
       <p>双方应对履约中获悉的对方非公开技术、业务资料、密钥和算例保密，仅为约定用途使用。公开信息、独立取得或开发的信息、依法应披露的信息除外。发现泄露或凭证被冒用时，应及时采取止损措施并通知对方。保密义务持续至信息合法公开或不再具备保密性。</p>
       <h2>五、工程数据与模型调用</h2>
-      <p>使用 Pro 时，兑换码用于核实受邀资格。每位受邀用户须单独签署，不得擅自转发或出售兑换码及个人下载凭证。启用微信模块前，应取得处理相关消息和附件的合法授权，核对接收人和发送范围。选用在线模型处理消息时，所需上下文可能发送至相应服务商。请妥善管理本地记录、草稿与自动回复设置。反应器几何检查仅覆盖所列条件，不能替代工艺安全和设备规范审查。</p>
+      <p>使用 Pro 时，每位受邀用户须单独确认协议。兑换码仅用于在本机解密专业版安装包，不得擅自转发或出售兑换码与解密后的软件。启用微信模块前，应取得处理相关消息和附件的合法授权，核对接收人和发送范围。选用在线模型处理消息时，所需上下文可能发送至相应服务商。请妥善管理本地记录、草稿与自动回复设置。反应器几何检查仅覆盖所列条件，不能替代工艺安全和设备规范审查。</p>
       <p>试用方保留对其合法输入的图纸、数据与算例原有的权利。输出的归属和可用范围依适用法律、第三方许可及另行约定确定。请只处理有权使用的内容，按最小权限配置项目、终端和计算账号，先备份重要文件。不得提交国家秘密、未经授权的商业秘密、个人信息或其他受限制资料。</p>
       <p><strong>本地部署不代表全部数据只在本机处理。</strong>启用模型、智能体工具或远程计算时，对话、所选文件及片段、参数、日志和结果可能发送至配置的模型服务商、工具服务或计算端。启用前应核对接收方、用途、处理地点及留存政策并完成必要授权。无法确认合规时请勿连接或发送。本协议不代替向第三方提供数据或数据出境所需的告知、单独同意及其他法定程序。</p>
       <p>使用生成内容时应核实事实、来源和第三方权利，依法履行生成合成内容标识或声明义务，不得恶意删除或篡改依法添加的标识。反馈意见请先去除敏感信息。许可方可将不涉及保密信息的改进建议用于产品完善，不因此取得试用方工程资料的使用权。</p>
@@ -66,47 +69,33 @@
       <h2>七、违约、到期和终止</h2>
       <p>试用方可随时停止试用。发生违约，守约方可要求纠正并依法主张损失。违规分发、绕过地域或授权限制、泄密等严重违约或存在现实安全风险时，许可方可在必要范围内暂停相关授权或服务，及时说明原因并提供申诉途径。对可补救的其他违约，应先通知并给予合理改正期限；逾期未改或违约致使合同目的无法实现的，可依法解除。</p>
       <p>到期或终止后，试用方应停止使用，卸载并删除试用软件及专有资料副本，依法需留存的除外。请事先导出自有成果。保密、知识产权、应结费用、违约责任和争议解决条款按其性质继续有效。</p>
-      <h2>八、签署、适用法律与争议解决</h2>
-      <p>请阅读完整条款并核对签署信息。输入姓名、逐项确认并点击<strong>同意并签署</strong>按钮后，签署信息到达许可方指定系统并成功记录时协议生效，页面提供确认回执。此方式记录电子意思表示，不提供实名核验、公证或数字证书签名。协议实质变更须另行取得确认，不追溯变更已签署的版本。</p>
+      <h2>八、协议确认、适用法律与争议解决</h2>
+      <p>阅读完整条款、逐项勾选并点击相应版本的同意按钮，表示你接受本协议。该操作由浏览器在本机处理，不是实名核验或数字证书签名。请在使用前保存协议文本。未经同意，请勿下载、解密、安装或使用软件。协议实质变更须另行取得确认，不追溯变更已确认的版本。</p>
       <p>本协议适用中华人民共和国大陆地区法律。争议先协商解决，协商不成可向依法有管辖权的人民法院起诉。依法享有的投诉、举报、诉讼等权利不受限制。</p>
-      <h2 id="privacy">签署与下载的个人信息处理告知</h2>
-      <p>页面列明的许可方是签署信息的处理者。为订立、履行试用协议、管理下载授权及核对争议，系统记录签署人姓名、代表单位时的单位名称、确认事项、签署时间、回执编号、协议及安装包版本和校验值。Pro 兑换码仅用于资格核验，签约记录不保存明文兑换码。网络接入服务根据访问 IP 判断是否属于中国大陆网络，签约数据库不保存原始 IP。浏览器会短时保存仅用于下载的必要凭证，有效期 10 分钟。</p>
-      <p>签署记录在中国大陆境内保存，<span id="retention">保存期限在开放签署前公布</span>，到期删除或匿名化；法律另有规定或处理具体争议依法需要延长的，仅在必要范围内留存。签署信息不用于营销。未提供必要信息将无法在线签约下载，仍可浏览产品介绍。若通过 GitHub Pages 访问展示页，GitHub 会按其隐私声明记录访问 IP；正式签署信息仅交给下载服务处理。</p>
+      <h2 id="privacy">网页与下载的个人信息处理告知</h2>
+      <p>本页不要求填写姓名或单位。协议勾选和 Pro 兑换码仅在当前浏览器处理，不上传给许可方或 GitHub，许可方不建立在线签署记录。你可自行打印或保存本页。</p>
+      <p>本网站和安装文件托管于 GitHub。访问页面、获取安装包或加密分片时，GitHub 可能依其<a href="https://docs.github.com/zh/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">隐私声明</a>记录访问 IP 等网络信息。安装后启用在线模型或第三方模块时，请先核对第五条。</p>
       <p>如需条款说明、查询、复制、更正或删除个人信息、撤回基于同意的处理、提出异议，或反馈软件问题，请联系 <a href="mailto:lizifeng@ipe.ac.cn">lizifeng@ipe.ac.cn</a>。许可方将在核实请求人身份后依法处理。请勿在反馈邮件中发送密钥或未脱敏的工程数据。</p>
     </article>
-    <noscript>您可以使用浏览器打印功能保存协议。在线签署需要 JavaScript。</noscript>
-    <form id="accept" hidden autocomplete="off" method="post" action="./accept">
-      <h2 id="sign-title">签署确认</h2>
-      <fieldset id="identity" disabled hidden>
-        <legend>签署身份</legend>
-        <label><input type="radio" name="role" value="individual" required>本人试用</label>
-        <label><input type="radio" name="role" value="organization" required>代表单位</label>
-        <label class="text-field" id="company" hidden>单位全称<input type="text" name="organization" maxlength="160" disabled></label>
-        <label class="text-field">签署人姓名<input type="text" name="signer" maxlength="80" required></label>
-        <p>请核对姓名和单位。系统将按上方告知保存签署信息，请勿填写证件号或密钥。</p>
-      </fieldset>
-      <fieldset id="invitation" hidden disabled>
-        <legend>Pro 兑换</legend>
-        <label for="pro-code">专业版兑换码</label>
-        <input type="password" id="pro-code" name="proCode" required maxlength="128" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="输入受邀时收到的兑换码">
-        <p>兑换码区分大小写。核验成功并签署协议后，即可在此浏览器下载专业版。</p>
-      </fieldset>
+    <noscript>请启用 JavaScript 确认协议并获取下载链接。</noscript>
+    <form id="accept" autocomplete="off">
+      <h2>确认协议并下载标准版</h2>
       <label class="check"><input type="checkbox" name="region" required><span>我确认仅在中国大陆境内网络下载和使用，不向境外提供访问。</span></label>
       <label class="check"><input type="checkbox" name="license" required><span>我了解本版本仅供内部评估，后续更新不免费提供，模型和算力费用另计。</span></label>
       <label class="check"><input type="checkbox" name="risks" required><span>我了解数据发送范围、自动执行风险和工程复核要求，已阅读个人信息处理告知。</span></label>
-      <label class="check"><input type="checkbox" name="agreement" required><span>我有权签署，已阅读并同意《PED Studio 软件试用协议》全部条款。</span></label>
-      <div class="actions"><button class="btn primary" type="submit" disabled>同意并签署</button><a href="./index.html">取消并返回</a></div>
+      <label class="check"><input type="checkbox" name="agreement" required><span>我有权代表自己或所在单位确认，已阅读并同意《PED Studio 软件试用协议》全部条款。</span></label>
+      <div class="actions"><button class="btn primary" type="submit" disabled>同意并获取下载链接</button><a href="./index.html">取消并返回</a></div>
       <p id="problem" role="alert"></p>
     </form>
     <dialog id="confirmation" aria-labelledby="result-title">
       <button type="button" id="dismiss" class="icon-btn" aria-label="关闭" autofocus>×</button>
-      <h2 id="result-title">签署结果</h2>
-      <p id="result-message"></p>
-      <div id="delivery" hidden>
-        <p id="receipt"></p>
-        <p>安装包 SHA-256<br><code id="digest"></code></p>
+      <h2 id="result-title">PED Studio 3.5.1</h2>
+      <p>已确认试用协议。点击下方按钮从 GitHub 下载安装包，无需登录。</p>
+      <div id="delivery">
+        <p>Windows 10 / 11 x64 · 298.8 MB · 未签名</p>
         <a id="installer" class="btn primary" target="_blank" rel="noopener noreferrer">下载 Windows x64 安装包</a>
-        <button type="button" id="save">保存协议与签署回执</button>
+        <p>安装包 SHA-256<br><code>f9be13ae84a03269b9c0e70d3e2981046faae038503b117fc066c4b43e4f07ad</code></p>
+        <button type="button" id="save">保存协议与本机确认记录</button>
       </div>
       <a class="help" href="mailto:lizifeng@ipe.ac.cn">联系 lizifeng@ipe.ac.cn</a>
     </dialog>
